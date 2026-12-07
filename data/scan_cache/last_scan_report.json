@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-17",
+  "date": "2026-12-07",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -14,8 +14,8 @@
       "count": 6
     },
     "x_twitter": {
-      "status": "live (7 hits; file:7 from x_hits.json; api:skipped (no X_BEARER_TOKEN))",
-      "count": 7
+      "status": "live (8 hits; file:8 from x_hits.json; api:skipped (no X_BEARER_TOKEN))",
+      "count": 8
     },
     "runninghub": {
       "status": "best-effort homepage (no public feed API; TODO)",
@@ -31,16 +31,16 @@
     }
   },
   "counts": {
-    "raw": 29,
-    "deduped": 27,
-    "daily_written": 7,
+    "raw": 30,
+    "deduped": 28,
+    "daily_written": 28,
     "suggestions": 15
   },
   "sample_titles": [
-    "Boost.space AgentOS (via Product Hunt)",
-    "Pharen Hub (via Product Hunt)",
-    "ChatGPT Wallet (via Product Hunt)",
-    "AgentWatch (via Product Hunt)",
-    "Docsy (via Product Hunt)"
+    "Nibbu (via Product Hunt)",
+    "Human Required (via Product Hunt)",
+    "Mira (via Product Hunt)",
+    "Qwen4-35B-A3B (via Product Hunt)",
+    "dl.new (via Product Hunt)"
   ]
 }

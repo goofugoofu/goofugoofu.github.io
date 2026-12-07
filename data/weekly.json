@@ -1,5 +1,118 @@
 [
   {
+    "id": "week-2026-w50-scan",
+    "week_label_zh": "2026 年第 50 周",
+    "week_label_en": "Week 50, 2026",
+    "date_range": "2026-12-07 — 2026-12-13",
+    "title_zh": "本周扫描更新（2026-12-07）",
+    "title_en": "Weekly scan update (2026-12-07)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "deepsite",
+      "runninghub",
+      "higgsfield"
+    ],
+    "highlights_zh": [
+      "Nibbu（来自 Product Hunt）",
+      "Human Required（来自 Product Hunt）",
+      "Mira（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Product Hunt）",
+      "dl.new（来自 Product Hunt）",
+      "PandaProbe（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Hugging Face）",
+      "Ergo（来自 Hugging Face）"
+    ],
+    "highlights_en": [
+      "Nibbu (via Product Hunt)",
+      "Human Required (via Product Hunt)",
+      "Mira (via Product Hunt)",
+      "Qwen4-35B-A3B (via Product Hunt)",
+      "dl.new (via Product Hunt)",
+      "PandaProbe (via Product Hunt)",
+      "Qwen4-35B-A3B (via Hugging Face)",
+      "Ergo (via Hugging Face)"
+    ],
+    "updated_at": "2026-12-07T00:07:37.305567+00:00"
+  },
+  {
+    "id": "week-2026-w49-scan",
+    "week_label_zh": "2026 年第 49 周",
+    "week_label_en": "Week 49, 2026",
+    "date_range": "2026-11-30 — 2026-12-06",
+    "title_zh": "本周扫描更新（2026-12-04）",
+    "title_en": "Weekly scan update (2026-12-04)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×3、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×3, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "kling",
+      "deepsite",
+      "runninghub",
+      "higgsfield"
+    ],
+    "highlights_zh": [
+      "CreateOS Sandbox OSS（来自 Product Hunt）",
+      "MAI Realtime 1（来自 Product Hunt）",
+      "Dark Studio（来自 Product Hunt）",
+      "Waku Agent（来自 Product Hunt）",
+      "Eevi（来自 Product Hunt）",
+      "Rook for Agent Assurance（来自 Product Hunt）",
+      "Ergo（来自 Hugging Face）",
+      "Unlimited-SVG（来自 Hugging Face）"
+    ],
+    "highlights_en": [
+      "CreateOS Sandbox OSS (via Product Hunt)",
+      "MAI Realtime 1 (via Product Hunt)",
+      "Dark Studio (via Product Hunt)",
+      "Waku Agent (via Product Hunt)",
+      "Eevi (via Product Hunt)",
+      "Rook for Agent Assurance (via Product Hunt)",
+      "Ergo (via Hugging Face)",
+      "Unlimited-SVG (via Hugging Face)"
+    ],
+    "updated_at": "2026-12-04T00:07:57.514818+00:00"
+  },
+  {
+    "id": "week-2026-w48-scan",
+    "week_label_zh": "2026 年第 48 周",
+    "week_label_en": "Week 48, 2026",
+    "date_range": "2026-11-23 — 2026-11-29",
+    "title_zh": "本周扫描更新（2026-11-27）",
+    "title_en": "Weekly scan update (2026-11-27)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×3、Hugging Face Spaces×2、GitHub×6、X×7、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×3, Hugging Face Spaces×2, GitHub×6, X×7, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "claude",
+      "kling",
+      "deepsite",
+      "chatgpt",
+      "gemini",
+      "runninghub",
+      "higgsfield"
+    ],
+    "highlights_zh": [
+      "Upsolve Harness 2.0（来自 Product Hunt）",
+      "Claude-Mem Cloud Sync（来自 Product Hunt）",
+      "Remora（来自 Product Hunt）",
+      "WhipDesk（来自 Product Hunt）",
+      "Flurra（来自 Product Hunt）",
+      "Transept AI（来自 Product Hunt）",
+      "Inkling-2-Mini（来自 Hugging Face）",
+      "Inkling-2-Mini-GGUF（来自 Hugging Face）"
+    ],
+    "highlights_en": [
+      "Upsolve Harness 2.0 (via Product Hunt)",
+      "Claude-Mem Cloud Sync (via Product Hunt)",
+      "Remora (via Product Hunt)",
+      "WhipDesk (via Product Hunt)",
+      "Flurra (via Product Hunt)",
+      "Transept AI (via Product Hunt)",
+      "Inkling-2-Mini (via Hugging Face)",
+      "Inkling-2-Mini-GGUF (via Hugging Face)"
+    ],
+    "updated_at": "2026-11-27T00:06:00.282388+00:00"
+  },
+  {
     "id": "week-2026-w47-scan",
     "week_label_zh": "2026 年第 47 周",
     "week_label_en": "Week 47, 2026",
