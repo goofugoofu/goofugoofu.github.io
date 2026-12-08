@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -33,14 +33,14 @@
   "counts": {
     "raw": 30,
     "deduped": 28,
-    "daily_written": 28,
+    "daily_written": 6,
     "suggestions": 15
   },
   "sample_titles": [
-    "Nibbu (via Product Hunt)",
-    "Human Required (via Product Hunt)",
-    "Mira (via Product Hunt)",
-    "Qwen4-35B-A3B (via Product Hunt)",
-    "dl.new (via Product Hunt)"
+    "Motn 2.0 (via Product Hunt)",
+    "Xtensio for Claude and ChatGPT (via Product Hunt)",
+    "Postproxy Ads (via Product Hunt)",
+    "Opaline (via Product Hunt)",
+    "HippO (via Product Hunt)"
   ]
 }

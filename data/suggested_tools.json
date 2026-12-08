@@ -1,14 +1,14 @@
 [
   {
-    "id": "nibbu",
-    "name_zh": "Nibbu",
-    "name_en": "Nibbu",
-    "url": "https://www.producthunt.com/products/nibbu",
+    "id": "motn-2-0",
+    "name_zh": "Motn 2.0",
+    "name_en": "Motn 2.0",
+    "url": "https://www.producthunt.com/products/motn-ai",
     "scenarios": [
-      "coding"
+      "image-video"
     ],
-    "one_liner_zh": "A Dynamic Island for every Mac, with Claude Code inside",
-    "one_liner_en": "A Dynamic Island for every Mac, with Claude Code inside",
+    "one_liner_zh": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+    "one_liner_en": "Make video ads in Claude & ChatGPT, edit them on a canvas",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -17,70 +17,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "human-required",
-    "name_zh": "Human Required",
-    "name_en": "Human Required",
-    "url": "https://www.producthunt.com/products/human-required",
-    "scenarios": [
-      "coding"
-    ],
-    "one_liner_zh": "Human Required is a Mac focus app for AI coding",
-    "one_liner_en": "Human Required is a Mac focus app for AI coding",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Product Hunt"
-    ],
-    "launched_or_updated_at": "2026-12-06",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "mira",
-    "name_zh": "Mira",
-    "name_en": "Mira",
-    "url": "https://www.producthunt.com/products/mirasim",
-    "scenarios": [
-      "agents"
-    ],
-    "one_liner_zh": "The agent workspace for builders who can't stop shipping",
-    "one_liner_en": "The agent workspace for builders who can't stop shipping",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Product Hunt"
-    ],
-    "launched_or_updated_at": "2026-12-06",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "qwen4-35b-a3b",
-    "name_zh": "Qwen4-35B-A3B",
-    "name_en": "Qwen4-35B-A3B",
-    "url": "https://www.producthunt.com/products/qwen3",
+    "id": "xtensio-for-claude-and-chatgpt",
+    "name_zh": "Xtensio for Claude and ChatGPT",
+    "name_en": "Xtensio for Claude and ChatGPT",
+    "url": "https://www.producthunt.com/products/xtensio",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "The first open-weight Qwen4 model built for local setups",
-    "one_liner_en": "The first open-weight Qwen4 model built for local setups",
+    "one_liner_zh": "AI researches, writes, designs. Team edits. Client says yes.",
+    "one_liner_en": "AI researches, writes, designs. Team edits. Client says yes.",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -89,23 +41,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "dl-new",
-    "name_zh": "dl.new",
-    "name_en": "dl.new",
-    "url": "https://www.producthunt.com/products/dl-new",
+    "id": "postproxy-ads",
+    "name_zh": "Postproxy Ads",
+    "name_en": "Postproxy Ads",
+    "url": "https://www.producthunt.com/products/postproxy",
     "scenarios": [
-      "coding",
       "agents"
     ],
-    "one_liner_zh": "A router with a flat bill for your coding agent",
-    "one_liner_en": "A router with a flat bill for your coding agent",
+    "one_liner_zh": "Boost posts and run ad campaigns via API or your agent",
+    "one_liner_en": "Boost posts and run ad campaigns via API or your agent",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -114,22 +65,70 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "pandaprobe",
-    "name_zh": "PandaProbe",
-    "name_en": "PandaProbe",
-    "url": "https://www.producthunt.com/products/pandaprobe",
+    "id": "opaline",
+    "name_zh": "Opaline",
+    "name_en": "Opaline",
+    "url": "https://www.producthunt.com/products/rudel",
+    "scenarios": [
+      "coding"
+    ],
+    "one_liner_zh": "Local analytics for Claude Code, Codex and Antigravity",
+    "one_liner_en": "Local analytics for Claude Code, Codex and Antigravity",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Product Hunt"
+    ],
+    "launched_or_updated_at": "2026-12-07",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "hippo",
+    "name_zh": "HippO",
+    "name_en": "HippO",
+    "url": "https://www.producthunt.com/products/hippo-3",
+    "scenarios": [
+      "coding"
+    ],
+    "one_liner_zh": "Your workstation's AI coding agents, in your pocket",
+    "one_liner_en": "Your workstation's AI coding agents, in your pocket",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Product Hunt"
+    ],
+    "launched_or_updated_at": "2026-12-07",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "ante",
+    "name_zh": "Ante",
+    "name_en": "Ante",
+    "url": "https://www.producthunt.com/products/ante-3",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Help your agents make fewer mistakes.",
-    "one_liner_en": "Help your agents make fewer mistakes.",
+    "one_liner_zh": "The knowledge base for the AI era",
+    "one_liner_en": "The knowledge base for the AI era",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -138,7 +137,7 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -152,8 +151,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈5830. Full id: Qwen/Qwen4-35B-A3B",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈5830. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈6454. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈6454. Full id: Qwen/Qwen4-35B-A3B",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -162,31 +161,7 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-06",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "ergo",
-    "name_zh": "Ergo",
-    "name_en": "Ergo",
-    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-    "scenarios": [
-      "research"
-    ],
-    "one_liner_zh": "Trending HF model (text-generation), likes≈2489. Full id: Amazon-FMR/Ergo",
-    "one_liner_en": "Trending HF model (text-generation), likes≈2489. Full id: Amazon-FMR/Ergo",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Hugging Face"
-    ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -200,8 +175,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2111. Full id: unsloth/Qwen4-35B-A3B-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2111. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2454. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2454. Full id: unsloth/Qwen4-35B-A3B-GGUF",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -210,7 +185,31 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "ergo",
+    "name_zh": "Ergo",
+    "name_en": "Ergo",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "scenarios": [
+      "research"
+    ],
+    "one_liner_zh": "Trending HF model (text-generation), likes≈2658. Full id: Amazon-FMR/Ergo",
+    "one_liner_en": "Trending HF model (text-generation), likes≈2658. Full id: Amazon-FMR/Ergo",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Hugging Face"
+    ],
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -224,8 +223,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2488. Full id: baidu/Unlimited-SVG",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2488. Full id: baidu/Unlimited-SVG",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2717. Full id: baidu/Unlimited-SVG",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2717. Full id: baidu/Unlimited-SVG",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -234,7 +233,7 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -248,8 +247,8 @@
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Popular HF Space (docker), likes≈14169. id=open-llm-leaderboard/open_llm_leaderboard",
-    "one_liner_en": "Popular HF Space (docker), likes≈14169. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_zh": "Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_en": "Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -258,7 +257,7 @@
     "sources": [
       "Hugging Face Spaces"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -282,7 +281,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -306,7 +305,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -330,7 +329,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -355,7 +354,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-06",
+    "launched_or_updated_at": "2026-12-07",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,

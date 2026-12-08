@@ -4,36 +4,31 @@
     "week_label_zh": "2026 年第 50 周",
     "week_label_en": "Week 50, 2026",
     "date_range": "2026-12-07 — 2026-12-13",
-    "title_zh": "本周扫描更新（2026-12-07）",
-    "title_en": "Weekly scan update (2026-12-07)",
-    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
-    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "title_zh": "本周扫描更新（2026-12-08）",
+    "title_en": "Weekly scan update (2026-12-08)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6. Reuse as newsletter draft.",
     "tool_ids": [
-      "deepsite",
-      "runninghub",
-      "higgsfield"
+      "chatgpt",
+      "claude"
     ],
     "highlights_zh": [
-      "Nibbu（来自 Product Hunt）",
-      "Human Required（来自 Product Hunt）",
-      "Mira（来自 Product Hunt）",
-      "Qwen4-35B-A3B（来自 Product Hunt）",
-      "dl.new（来自 Product Hunt）",
-      "PandaProbe（来自 Product Hunt）",
-      "Qwen4-35B-A3B（来自 Hugging Face）",
-      "Ergo（来自 Hugging Face）"
+      "Motn 2.0（来自 Product Hunt）",
+      "Xtensio for Claude and ChatGPT（来自 Product Hunt）",
+      "Postproxy Ads（来自 Product Hunt）",
+      "Opaline（来自 Product Hunt）",
+      "HippO（来自 Product Hunt）",
+      "Ante（来自 Product Hunt）"
     ],
     "highlights_en": [
-      "Nibbu (via Product Hunt)",
-      "Human Required (via Product Hunt)",
-      "Mira (via Product Hunt)",
-      "Qwen4-35B-A3B (via Product Hunt)",
-      "dl.new (via Product Hunt)",
-      "PandaProbe (via Product Hunt)",
-      "Qwen4-35B-A3B (via Hugging Face)",
-      "Ergo (via Hugging Face)"
+      "Motn 2.0 (via Product Hunt)",
+      "Xtensio for Claude and ChatGPT (via Product Hunt)",
+      "Postproxy Ads (via Product Hunt)",
+      "Opaline (via Product Hunt)",
+      "HippO (via Product Hunt)",
+      "Ante (via Product Hunt)"
     ],
-    "updated_at": "2026-12-07T00:07:37.305567+00:00"
+    "updated_at": "2026-12-08T00:10:18.491144+00:00"
   },
   {
     "id": "week-2026-w49-scan",
