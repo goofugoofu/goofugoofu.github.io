@@ -4,31 +4,36 @@
     "week_label_zh": "2026 年第 50 周",
     "week_label_en": "Week 50, 2026",
     "date_range": "2026-12-07 — 2026-12-13",
-    "title_zh": "本周扫描更新（2026-12-08）",
-    "title_en": "Weekly scan update (2026-12-08)",
-    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6。可作通讯草稿。",
-    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6. Reuse as newsletter draft.",
+    "title_zh": "本周扫描更新（2026-12-09）",
+    "title_en": "Weekly scan update (2026-12-09)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
     "tool_ids": [
-      "chatgpt",
-      "claude"
+      "deepsite",
+      "runninghub",
+      "higgsfield"
     ],
     "highlights_zh": [
-      "Motn 2.0（来自 Product Hunt）",
-      "Xtensio for Claude and ChatGPT（来自 Product Hunt）",
-      "Postproxy Ads（来自 Product Hunt）",
-      "Opaline（来自 Product Hunt）",
-      "HippO（来自 Product Hunt）",
-      "Ante（来自 Product Hunt）"
+      "Loopback Inbox（来自 Product Hunt）",
+      "Concourse（来自 Product Hunt）",
+      "Triagic（来自 Product Hunt）",
+      "Aux Browser（来自 Product Hunt）",
+      "Makelead（来自 Product Hunt）",
+      "Shotmaxxing（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Hugging Face）",
+      "Qwen4-35B-A3B-GGUF（来自 Hugging Face）"
     ],
     "highlights_en": [
-      "Motn 2.0 (via Product Hunt)",
-      "Xtensio for Claude and ChatGPT (via Product Hunt)",
-      "Postproxy Ads (via Product Hunt)",
-      "Opaline (via Product Hunt)",
-      "HippO (via Product Hunt)",
-      "Ante (via Product Hunt)"
+      "Loopback Inbox (via Product Hunt)",
+      "Concourse (via Product Hunt)",
+      "Triagic (via Product Hunt)",
+      "Aux Browser (via Product Hunt)",
+      "Makelead (via Product Hunt)",
+      "Shotmaxxing (via Product Hunt)",
+      "Qwen4-35B-A3B (via Hugging Face)",
+      "Qwen4-35B-A3B-GGUF (via Hugging Face)"
     ],
-    "updated_at": "2026-12-08T00:10:18.491144+00:00"
+    "updated_at": "2026-12-09T00:04:28.938765+00:00"
   },
   {
     "id": "week-2026-w49-scan",

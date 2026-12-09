@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -33,14 +33,14 @@
   "counts": {
     "raw": 30,
     "deduped": 28,
-    "daily_written": 6,
+    "daily_written": 28,
     "suggestions": 15
   },
   "sample_titles": [
-    "Motn 2.0 (via Product Hunt)",
-    "Xtensio for Claude and ChatGPT (via Product Hunt)",
-    "Postproxy Ads (via Product Hunt)",
-    "Opaline (via Product Hunt)",
-    "HippO (via Product Hunt)"
+    "Loopback Inbox (via Product Hunt)",
+    "Concourse (via Product Hunt)",
+    "Triagic (via Product Hunt)",
+    "Aux Browser (via Product Hunt)",
+    "Makelead (via Product Hunt)"
   ]
 }

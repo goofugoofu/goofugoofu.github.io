@@ -1,5 +1,435 @@
 [
   {
+    "id": "daily-2026-12-09-1-loopback-inbox",
+    "date": "2026-12-09",
+    "title_zh": "Loopback Inbox（来自 Product Hunt）",
+    "title_en": "Loopback Inbox (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。One inbox for every agent you run 相关场景：智能体。",
+    "summary_en": "Source: Product Hunt. One inbox for every agent you run Scenarios: agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "agents"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/loopback-inbox",
+    "scan_name": "Loopback Inbox"
+  },
+  {
+    "id": "daily-2026-12-09-2-concourse",
+    "date": "2026-12-09",
+    "title_zh": "Concourse（来自 Product Hunt）",
+    "title_en": "Concourse (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Build proactive finance AI agents on your data 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Build proactive finance AI agents on your data Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/concourse-2",
+    "scan_name": "Concourse"
+  },
+  {
+    "id": "daily-2026-12-09-3-triagic",
+    "date": "2026-12-09",
+    "title_zh": "Triagic（来自 Product Hunt）",
+    "title_en": "Triagic (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。AI that investigates support tickets on your own systems. 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. AI that investigates support tickets on your own systems. Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/triagic",
+    "scan_name": "Triagic"
+  },
+  {
+    "id": "daily-2026-12-09-4-aux-browser",
+    "date": "2026-12-09",
+    "title_zh": "Aux Browser（来自 Product Hunt）",
+    "title_en": "Aux Browser (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。The browser built for you and your agents 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. The browser built for you and your agents Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/aux-browser",
+    "scan_name": "Aux Browser"
+  },
+  {
+    "id": "daily-2026-12-09-5-makelead",
+    "date": "2026-12-09",
+    "title_zh": "Makelead（来自 Product Hunt）",
+    "title_en": "Makelead (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。The AI sales rep that books meetings for you 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. The AI sales rep that books meetings for you Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/makelead",
+    "scan_name": "Makelead"
+  },
+  {
+    "id": "daily-2026-12-09-6-shotmaxxing",
+    "date": "2026-12-09",
+    "title_zh": "Shotmaxxing（来自 Product Hunt）",
+    "title_en": "Shotmaxxing (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。The screen recorder for your AI agent to film demos 相关场景：智能体。",
+    "summary_en": "Source: Product Hunt. The screen recorder for your AI agent to film demos Scenarios: agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "agents"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/shotmaxxing",
+    "scan_name": "Shotmaxxing"
+  },
+  {
+    "id": "daily-2026-12-09-7-qwen4-35b-a3b",
+    "date": "2026-12-09",
+    "title_zh": "Qwen4-35B-A3B（来自 Hugging Face）",
+    "title_en": "Qwen4-35B-A3B (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈6981. Full id: Qwen/Qwen4-35B-A3B 相关场景：做图/视频。",
+    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈6981. Full id: Qwen/Qwen4-35B-A3B Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "scan_name": "Qwen4-35B-A3B"
+  },
+  {
+    "id": "daily-2026-12-09-8-qwen4-35b-a3b-gguf",
+    "date": "2026-12-09",
+    "title_zh": "Qwen4-35B-A3B-GGUF（来自 Hugging Face）",
+    "title_en": "Qwen4-35B-A3B-GGUF (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈2697. Full id: unsloth/Qwen4-35B-A3B-GGUF 相关场景：做图/视频。",
+    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈2697. Full id: unsloth/Qwen4-35B-A3B-GGUF Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "scan_name": "Qwen4-35B-A3B-GGUF"
+  },
+  {
+    "id": "daily-2026-12-09-9-ergo",
+    "date": "2026-12-09",
+    "title_zh": "Ergo（来自 Hugging Face）",
+    "title_en": "Ergo (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (text-generation), likes≈2724. Full id: Amazon-FMR/Ergo 相关场景：研究检索。",
+    "summary_en": "Source: Hugging Face. Trending HF model (text-generation), likes≈2724. Full id: Amazon-FMR/Ergo Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
+    "scan_name": "Ergo"
+  },
+  {
+    "id": "daily-2026-12-09-10-qwen4-35b-a3b-uncensored",
+    "date": "2026-12-09",
+    "title_zh": "Qwen4-35B-A3B-Uncensored-GGUF（来自 Hugging Face）",
+    "title_en": "Qwen4-35B-A3B-Uncensored-GGUF (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈1670. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 相关场景：做图/视频。",
+    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈1670. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "scan_name": "Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+    "id": "daily-2026-12-09-11-deepsite",
+    "date": "2026-12-09",
+    "title_zh": "deepsite（来自 Hugging Face Spaces）",
+    "title_en": "deepsite (via Hugging Face Spaces)",
+    "summary_zh": "扫描来源：Hugging Face Spaces。Popular HF Space (docker), likes≈16554. id=enzostvs/deepsite 相关场景：研究检索。",
+    "summary_en": "Source: Hugging Face Spaces. Popular HF Space (docker), likes≈16554. id=enzostvs/deepsite Scenarios: research.",
+    "related_tool_ids": [
+      "deepsite"
+    ],
+    "tags": [
+      "research"
+    ],
+    "source": "Hugging Face Spaces",
+    "source_url": "https://huggingface.co/spaces/enzostvs/deepsite",
+    "scan_name": "deepsite"
+  },
+  {
+    "id": "daily-2026-12-09-12-open-llm-leaderboard",
+    "date": "2026-12-09",
+    "title_zh": "open_llm_leaderboard（来自 Hugging Face Spaces）",
+    "title_en": "open_llm_leaderboard (via Hugging Face Spaces)",
+    "summary_zh": "扫描来源：Hugging Face Spaces。Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard 相关场景：研究检索。",
+    "summary_en": "Source: Hugging Face Spaces. Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Hugging Face Spaces",
+    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "scan_name": "open_llm_leaderboard"
+  },
+  {
+    "id": "daily-2026-12-09-13-mvplab-ai-agentdream",
+    "date": "2026-12-09",
+    "title_zh": "mvplab-ai/agentdream（来自 GitHub）",
+    "title_en": "mvplab-ai/agentdream (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfac… 相关场景：写代码、智能体。",
+    "summary_en": "Source: GitHub. Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfac… Scenarios: coding, agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "agents"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/mvplab-ai/agentdream",
+    "scan_name": "mvplab-ai/agentdream"
+  },
+  {
+    "id": "daily-2026-12-09-14-hellduskaurora-deadline-",
+    "date": "2026-12-09",
+    "title_zh": "HellduskAurora/Deadline-resp-Tracker-AI（来自 GitHub）",
+    "title_en": "HellduskAurora/Deadline-resp-Tracker-AI (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。📅 AI-powered academic deadline assistant that uses Gemini Vision to extract assignments, exams, projects & submission dates from academic documents, with smart … 相关场景：写代码。",
+    "summary_en": "Source: GitHub. 📅 AI-powered academic deadline assistant that uses Gemini Vision to extract assignments, exams, projects & submission dates from academic documents, with smart … Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/HellduskAurora/Deadline-resp-Tracker-AI",
+    "scan_name": "HellduskAurora/Deadline-resp-Tracker-AI"
+  },
+  {
+    "id": "daily-2026-12-09-15-zhou2040321-prog-free-ai",
+    "date": "2026-12-09",
+    "title_zh": "zhou2040321-prog/free-ai-api（来自 GitHub）",
+    "title_en": "zhou2040321-prog/free-ai-api (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★35 相关场景：写代码。",
+    "summary_en": "Source: GitHub. Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★35 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/zhou2040321-prog/free-ai-api",
+    "scan_name": "zhou2040321-prog/free-ai-api"
+  },
+  {
+    "id": "daily-2026-12-09-16-haschka-qe",
+    "date": "2026-12-09",
+    "title_zh": "haschka/qe（来自 GitHub）",
+    "title_en": "haschka/qe (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。A CPU Only Inference Engine for Qwen3.8-flash-next ★33 相关场景：写代码。",
+    "summary_en": "Source: GitHub. A CPU Only Inference Engine for Qwen3.8-flash-next ★33 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/haschka/qe",
+    "scan_name": "haschka/qe"
+  },
+  {
+    "id": "daily-2026-12-09-17-blankengineers-clyffe",
+    "date": "2026-12-09",
+    "title_zh": "BlankEngineers/Clyffe（来自 GitHub）",
+    "title_en": "BlankEngineers/Clyffe (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。Clyffe (ARC II) — Native LittleBit-2 Language Model trained from random initialization by Blank Engineers (ARC Ecosystem). ★30 相关场景：写代码。",
+    "summary_en": "Source: GitHub. Clyffe (ARC II) — Native LittleBit-2 Language Model trained from random initialization by Blank Engineers (ARC Ecosystem). ★30 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/BlankEngineers/Clyffe",
+    "scan_name": "BlankEngineers/Clyffe"
+  },
+  {
+    "id": "daily-2026-12-09-18-tmlr-group-alphahebe",
+    "date": "2026-12-09",
+    "title_zh": "tmlr-group/AlphaHebe（来自 GitHub）",
+    "title_en": "tmlr-group/AlphaHebe (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。A system for improving models and harnesses through agent measurements. ★27 相关场景：写代码、智能体。",
+    "summary_en": "Source: GitHub. A system for improving models and harnesses through agent measurements. ★27 Scenarios: coding, agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "agents"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/tmlr-group/AlphaHebe",
+    "scan_name": "tmlr-group/AlphaHebe"
+  },
+  {
+    "id": "daily-2026-12-09-19-fere-ai-2",
+    "date": "2026-12-09",
+    "title_zh": "Fere AI 2（来自 X）",
+    "title_en": "Fere AI 2 (via X)",
+    "summary_zh": "扫描来源：X。@ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … 相关场景：智能体。",
+    "summary_en": "Source: X. @ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … Scenarios: agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "agents"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/ZenithYeAI/status/2127552822874960073",
+    "scan_name": "Fere AI 2"
+  },
+  {
+    "id": "daily-2026-12-09-20-belfort-labs-says-bel-0-",
+    "date": "2026-12-09",
+    "title_zh": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today（来自 X）",
+    "title_en": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today (via X)",
+    "summary_zh": "扫描来源：X。@doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… 相关场景：研究检索。",
+    "summary_en": "Source: X. @doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/doyun_dev_kor/status/2127502930454761739",
+    "scan_name": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today"
+  },
+  {
+    "id": "daily-2026-12-09-21-meat-livestock-australia",
+    "date": "2026-12-09",
+    "title_zh": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers （来自 X）",
+    "title_en": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers  (via X)",
+    "summary_zh": "扫描来源：X。@Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… 相关场景：研究检索。",
+    "summary_en": "Source: X. @Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/Sprayflyr/status/2127501115973661096",
+    "scan_name": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers "
+  },
+  {
+    "id": "daily-2026-12-09-22-we-re-live-on-product-hu",
+    "date": "2026-12-09",
+    "title_zh": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C（来自 X）",
+    "title_en": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C (via X)",
+    "summary_zh": "扫描来源：X。@sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… 相关场景：写代码。",
+    "summary_en": "Source: X. @sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/sigship/status/2127453003838025968",
+    "scan_name": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C"
+  },
+  {
+    "id": "daily-2026-12-09-23-sigship-is-live-on-produ",
+    "date": "2026-12-09",
+    "title_zh": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h（来自 X）",
+    "title_en": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h (via X)",
+    "summary_zh": "扫描来源：X。@smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … 相关场景：写代码。",
+    "summary_en": "Source: X. @smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/smitesh_smb/status/2127450639957742017",
+    "scan_name": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h"
+  },
+  {
+    "id": "daily-2026-12-09-24-tomorrow-i-m-launching-a",
+    "date": "2026-12-09",
+    "title_zh": "Tomorrow I'm launching AEOtic on Product Hunt（来自 X）",
+    "title_en": "Tomorrow I'm launching AEOtic on Product Hunt (via X)",
+    "summary_zh": "扫描来源：X。@kush0l: Tomorrow I'm launching AEOtic on Product Hunt.  It checks whether AI answer engines like ChatGPT, Perplexity and Google AI Overviews can read and cite … 相关场景：写代码、智能体。",
+    "summary_en": "Source: X. @kush0l: Tomorrow I'm launching AEOtic on Product Hunt.  It checks whether AI answer engines like ChatGPT, Perplexity and Google AI Overviews can read and cite … Scenarios: coding, agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "agents"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/kush0l/status/2127433406095257956",
+    "scan_name": "Tomorrow I'm launching AEOtic on Product Hunt"
+  },
+  {
+    "id": "daily-2026-12-09-25-tomorrow-is-launch-day",
+    "date": "2026-12-09",
+    "title_zh": "🚀 Tomorrow is launch day（来自 X）",
+    "title_en": "🚀 Tomorrow is launch day (via X)",
+    "summary_zh": "扫描来源：X。@manalsheded2807: 🚀 Tomorrow is launch day!  On December 1, Potentia takes its next big step on Product Hunt.  500 bilingual simulations. Real-world challenges.… 相关场景：研究检索。",
+    "summary_en": "Source: X. @manalsheded2807: 🚀 Tomorrow is launch day!  On December 1, Potentia takes its next big step on Product Hunt.  500 bilingual simulations. Real-world challenges.… Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/manalsheded2807/status/2127411466672218356",
+    "scan_name": "🚀 Tomorrow is launch day"
+  },
+  {
+    "id": "daily-2026-12-09-26-cadyam-is-live-on-produc",
+    "date": "2026-12-09",
+    "title_zh": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app （来自 X）",
+    "title_en": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app  (via X)",
+    "summary_zh": "扫描来源：X。@codeyam_ai: CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app where you and your AI agent work in the same file: CAD in 2D and 3D, home r… 相关场景：做图/视频、智能体。",
+    "summary_en": "Source: X. @codeyam_ai: CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app where you and your AI agent work in the same file: CAD in 2D and 3D, home r… Scenarios: image-video, agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video",
+      "agents"
+    ],
+    "source": "X",
+    "source_url": "https://x.com/codeyam_ai/status/2127397662580154578",
+    "scan_name": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app "
+  },
+  {
+    "id": "daily-2026-12-09-27-runninghub-ai",
+    "date": "2026-12-09",
+    "title_zh": "RunningHub AI（来自 RunningHub）",
+    "title_en": "RunningHub AI (via RunningHub)",
+    "summary_zh": "扫描来源：RunningHub。Best-effort homepage check OK. TODO: wire a real changelog/API when available. 相关场景：做图/视频。",
+    "summary_en": "Source: RunningHub. Best-effort homepage check OK. TODO: wire a real changelog/API when available. Scenarios: image-video.",
+    "related_tool_ids": [
+      "runninghub"
+    ],
+    "tags": [
+      "image-video"
+    ],
+    "source": "RunningHub",
+    "source_url": "https://www.runninghub.ai",
+    "scan_name": "RunningHub AI"
+  },
+  {
+    "id": "daily-2026-12-09-28-higgsfield-ai-ai-native-",
+    "date": "2026-12-09",
+    "title_zh": "Higgsfield AI — AI-native creative suite（来自 Higgsfield）",
+    "title_en": "Higgsfield AI — AI-native creative suite (via Higgsfield)",
+    "summary_zh": "扫描来源：Higgsfield。Best-effort homepage check OK. TODO: public changelog/API not wired. 相关场景：做图/视频。",
+    "summary_en": "Source: Higgsfield. Best-effort homepage check OK. TODO: public changelog/API not wired. Scenarios: image-video.",
+    "related_tool_ids": [
+      "higgsfield"
+    ],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Higgsfield",
+    "source_url": "https://higgsfield.ai",
+    "scan_name": "Higgsfield AI — AI-native creative suite"
+  },
+  {
     "id": "daily-2026-12-08-1-motn-2-0",
     "date": "2026-12-08",
     "title_zh": "Motn 2.0（来自 Product Hunt）",
@@ -1104,436 +1534,5 @@
     "source": "Product Hunt",
     "source_url": "https://www.producthunt.com/products/xiaomi-lens-0",
     "scan_name": "Xiaomi-Lens-0"
-  },
-  {
-    "id": "daily-2026-12-02-4-excellent",
-    "date": "2026-12-02",
-    "title_zh": "Excellent（来自 Product Hunt）",
-    "title_en": "Excellent (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Find and stop what your AI agents get wrong 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. Find and stop what your AI agents get wrong Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/excellent-for-mac",
-    "scan_name": "Excellent"
-  },
-  {
-    "id": "daily-2026-12-02-5-one",
-    "date": "2026-12-02",
-    "title_zh": "One（来自 Product Hunt）",
-    "title_en": "One (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The trust layer for AI agents 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. The trust layer for AI agents Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/one-11",
-    "scan_name": "One"
-  },
-  {
-    "id": "daily-2026-12-02-6-relai-agent-eval-loop",
-    "date": "2026-12-02",
-    "title_zh": "RELAI Agent Eval Loop（来自 Product Hunt）",
-    "title_en": "RELAI Agent Eval Loop (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Make your coding agent measurably better at your codebase 相关场景：写代码、智能体。",
-    "summary_en": "Source: Product Hunt. Make your coding agent measurably better at your codebase Scenarios: coding, agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding",
-      "agents"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/relai-agent-eval-loop",
-    "scan_name": "RELAI Agent Eval Loop"
-  },
-  {
-    "id": "daily-2026-12-02-7-inkling-2-mini",
-    "date": "2026-12-02",
-    "title_zh": "Inkling-2-Mini（来自 Hugging Face）",
-    "title_en": "Inkling-2-Mini (via Hugging Face)",
-    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈7157. Full id: thinkingmachines/Inkling-2-Mini 相关场景：做图/视频。",
-    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈7157. Full id: thinkingmachines/Inkling-2-Mini Scenarios: image-video.",
-    "related_tool_ids": [
-      "kling"
-    ],
-    "tags": [
-      "image-video"
-    ],
-    "source": "Hugging Face",
-    "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "scan_name": "Inkling-2-Mini"
-  },
-  {
-    "id": "daily-2026-12-02-8-ternary-bonsai-2-5-27b-g",
-    "date": "2026-12-02",
-    "title_zh": "Ternary-Bonsai-2.5-27B-GGUF（来自 Hugging Face）",
-    "title_en": "Ternary-Bonsai-2.5-27B-GGUF (via Hugging Face)",
-    "summary_zh": "扫描来源：Hugging Face。Trending HF model (text-generation), likes≈1141. Full id: prism-ml/Ternary-Bonsai-2.5-27B-GGUF 相关场景：研究检索。",
-    "summary_en": "Source: Hugging Face. Trending HF model (text-generation), likes≈1141. Full id: prism-ml/Ternary-Bonsai-2.5-27B-GGUF Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Hugging Face",
-    "source_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "scan_name": "Ternary-Bonsai-2.5-27B-GGUF"
-  },
-  {
-    "id": "daily-2026-12-02-9-unlimited-svg",
-    "date": "2026-12-02",
-    "title_zh": "Unlimited-SVG（来自 Hugging Face）",
-    "title_en": "Unlimited-SVG (via Hugging Face)",
-    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈774. Full id: baidu/Unlimited-SVG 相关场景：做图/视频。",
-    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈774. Full id: baidu/Unlimited-SVG Scenarios: image-video.",
-    "related_tool_ids": [],
-    "tags": [
-      "image-video"
-    ],
-    "source": "Hugging Face",
-    "source_url": "https://huggingface.co/baidu/Unlimited-SVG",
-    "scan_name": "Unlimited-SVG"
-  },
-  {
-    "id": "daily-2026-12-02-10-ergo",
-    "date": "2026-12-02",
-    "title_zh": "Ergo（来自 Hugging Face）",
-    "title_en": "Ergo (via Hugging Face)",
-    "summary_zh": "扫描来源：Hugging Face。Trending HF model (text-generation), likes≈617. Full id: Amazon-FMR/Ergo 相关场景：研究检索。",
-    "summary_en": "Source: Hugging Face. Trending HF model (text-generation), likes≈617. Full id: Amazon-FMR/Ergo Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Hugging Face",
-    "source_url": "https://huggingface.co/Amazon-FMR/Ergo",
-    "scan_name": "Ergo"
-  },
-  {
-    "id": "daily-2026-12-02-11-deepsite",
-    "date": "2026-12-02",
-    "title_zh": "deepsite（来自 Hugging Face Spaces）",
-    "title_en": "deepsite (via Hugging Face Spaces)",
-    "summary_zh": "扫描来源：Hugging Face Spaces。Popular HF Space (docker), likes≈16604. id=enzostvs/deepsite 相关场景：研究检索。",
-    "summary_en": "Source: Hugging Face Spaces. Popular HF Space (docker), likes≈16604. id=enzostvs/deepsite Scenarios: research.",
-    "related_tool_ids": [
-      "deepsite"
-    ],
-    "tags": [
-      "research"
-    ],
-    "source": "Hugging Face Spaces",
-    "source_url": "https://huggingface.co/spaces/enzostvs/deepsite",
-    "scan_name": "deepsite"
-  },
-  {
-    "id": "daily-2026-12-02-12-open-llm-leaderboard",
-    "date": "2026-12-02",
-    "title_zh": "open_llm_leaderboard（来自 Hugging Face Spaces）",
-    "title_en": "open_llm_leaderboard (via Hugging Face Spaces)",
-    "summary_zh": "扫描来源：Hugging Face Spaces。Popular HF Space (docker), likes≈14179. id=open-llm-leaderboard/open_llm_leaderboard 相关场景：研究检索。",
-    "summary_en": "Source: Hugging Face Spaces. Popular HF Space (docker), likes≈14179. id=open-llm-leaderboard/open_llm_leaderboard Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Hugging Face Spaces",
-    "source_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-    "scan_name": "open_llm_leaderboard"
-  },
-  {
-    "id": "daily-2026-12-02-13-mvplab-ai-agentdream",
-    "date": "2026-12-02",
-    "title_zh": "mvplab-ai/agentdream（来自 GitHub）",
-    "title_en": "mvplab-ai/agentdream (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfac… 相关场景：写代码、智能体。",
-    "summary_en": "Source: GitHub. Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfac… Scenarios: coding, agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding",
-      "agents"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/mvplab-ai/agentdream",
-    "scan_name": "mvplab-ai/agentdream"
-  },
-  {
-    "id": "daily-2026-12-02-14-oribi-oss-oribi",
-    "date": "2026-12-02",
-    "title_zh": "oribi-oss/Oribi（来自 GitHub）",
-    "title_en": "oribi-oss/Oribi (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。Python library for generating AI-ready data context without sharing raw data. ★22 相关场景：写代码。",
-    "summary_en": "Source: GitHub. Python library for generating AI-ready data context without sharing raw data. ★22 Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/oribi-oss/Oribi",
-    "scan_name": "oribi-oss/Oribi"
-  },
-  {
-    "id": "daily-2026-12-02-15-biforax-proxicord",
-    "date": "2026-12-02",
-    "title_zh": "biforax/proxicord（来自 GitHub）",
-    "title_en": "biforax/proxicord (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for producti… 相关场景：写代码、研究检索。",
-    "summary_en": "Source: GitHub. The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for producti… Scenarios: coding, research.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding",
-      "research"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/biforax/proxicord",
-    "scan_name": "biforax/proxicord"
-  },
-  {
-    "id": "daily-2026-12-02-16-r3drun3-reconai",
-    "date": "2026-12-02",
-    "title_zh": "R3DRUN3/reconai（来自 GitHub）",
-    "title_en": "R3DRUN3/reconai (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。AI that knocks on your own front door 🛰️ ★13 相关场景：写代码。",
-    "summary_en": "Source: GitHub. AI that knocks on your own front door 🛰️ ★13 Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/R3DRUN3/reconai",
-    "scan_name": "R3DRUN3/reconai"
-  },
-  {
-    "id": "daily-2026-12-02-17-runninghub-ai",
-    "date": "2026-12-02",
-    "title_zh": "RunningHub AI（来自 RunningHub）",
-    "title_en": "RunningHub AI (via RunningHub)",
-    "summary_zh": "扫描来源：RunningHub。Best-effort homepage check OK. TODO: wire a real changelog/API when available. 相关场景：做图/视频。",
-    "summary_en": "Source: RunningHub. Best-effort homepage check OK. TODO: wire a real changelog/API when available. Scenarios: image-video.",
-    "related_tool_ids": [
-      "runninghub"
-    ],
-    "tags": [
-      "image-video"
-    ],
-    "source": "RunningHub",
-    "source_url": "https://www.runninghub.ai",
-    "scan_name": "RunningHub AI"
-  },
-  {
-    "id": "daily-2026-12-02-18-higgsfield-ai-ai-native-",
-    "date": "2026-12-02",
-    "title_zh": "Higgsfield AI — AI-native creative suite（来自 Higgsfield）",
-    "title_en": "Higgsfield AI — AI-native creative suite (via Higgsfield)",
-    "summary_zh": "扫描来源：Higgsfield。Best-effort homepage check OK. TODO: public changelog/API not wired. 相关场景：做图/视频。",
-    "summary_en": "Source: Higgsfield. Best-effort homepage check OK. TODO: public changelog/API not wired. Scenarios: image-video.",
-    "related_tool_ids": [
-      "higgsfield"
-    ],
-    "tags": [
-      "image-video"
-    ],
-    "source": "Higgsfield",
-    "source_url": "https://higgsfield.ai",
-    "scan_name": "Higgsfield AI — AI-native creative suite"
-  },
-  {
-    "id": "daily-2026-12-01-1-kogvio-2-0",
-    "date": "2026-12-01",
-    "title_zh": "Kogvio 2.0（来自 Product Hunt）",
-    "title_en": "Kogvio 2.0 (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The System-Wide AI Vision Copilot 相关场景：写代码。",
-    "summary_en": "Source: Product Hunt. The System-Wide AI Vision Copilot Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/kogvio",
-    "scan_name": "Kogvio 2.0"
-  },
-  {
-    "id": "daily-2026-12-01-2-episode",
-    "date": "2026-12-01",
-    "title_zh": "Episode（来自 Product Hunt）",
-    "title_en": "Episode (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Import Claude or Figma pages and A/B test them live 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. Import Claude or Figma pages and A/B test them live Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/episode-2",
-    "scan_name": "Episode"
-  },
-  {
-    "id": "daily-2026-12-01-3-deskfit",
-    "date": "2026-12-01",
-    "title_zh": "DeskFit（来自 Product Hunt）",
-    "title_en": "DeskFit (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Your AI movement alarm and accountability app 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. Your AI movement alarm and accountability app Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/deskfit",
-    "scan_name": "DeskFit"
-  },
-  {
-    "id": "daily-2026-12-01-4-not24get-me",
-    "date": "2026-12-01",
-    "title_zh": "not24get.me（来自 Product Hunt）",
-    "title_en": "not24get.me (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Now with stored page copies, dead-link checks and AI search 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. Now with stored page copies, dead-link checks and AI search Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/not24get",
-    "scan_name": "not24get.me"
-  },
-  {
-    "id": "daily-2026-12-01-5-mai-cyber-2-flash",
-    "date": "2026-12-01",
-    "title_zh": "MAI Cyber 2 Flash（来自 Product Hunt）",
-    "title_en": "MAI Cyber 2 Flash (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Microsoft’s low-cost security AI with a 1M-token context 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. Microsoft’s low-cost security AI with a 1M-token context Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/mai-image-2-3",
-    "scan_name": "MAI Cyber 2 Flash"
-  },
-  {
-    "id": "daily-2026-12-01-6-adctrl",
-    "date": "2026-12-01",
-    "title_zh": "AdCtrl（来自 Product Hunt）",
-    "title_en": "AdCtrl (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The ad agency inside your AI. 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. The ad agency inside your AI. Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/adctrl",
-    "scan_name": "AdCtrl"
-  },
-  {
-    "id": "daily-2026-12-01-7-zhou2040321-prog-free-ai",
-    "date": "2026-12-01",
-    "title_zh": "zhou2040321-prog/free-ai-api（来自 GitHub）",
-    "title_en": "zhou2040321-prog/free-ai-api (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★24 相关场景：写代码。",
-    "summary_en": "Source: GitHub. Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★24 Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/zhou2040321-prog/free-ai-api",
-    "scan_name": "zhou2040321-prog/free-ai-api"
-  },
-  {
-    "id": "daily-2026-12-01-8-lucidrains-supermimic-py",
-    "date": "2026-12-01",
-    "title_zh": "lucidrains/supermimic-pytorch（来自 GitHub）",
-    "title_en": "lucidrains/supermimic-pytorch (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。Unofficial implementation of Supermimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model, from Qiayuan Liao et al. of Berkeley ★16 相关场景：写代码。",
-    "summary_en": "Source: GitHub. Unofficial implementation of Supermimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model, from Qiayuan Liao et al. of Berkeley ★16 Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/lucidrains/supermimic-pytorch",
-    "scan_name": "lucidrains/supermimic-pytorch"
-  },
-  {
-    "id": "daily-2026-12-01-9-fere-ai-2",
-    "date": "2026-12-01",
-    "title_zh": "Fere AI 2（来自 X）",
-    "title_en": "Fere AI 2 (via X)",
-    "summary_zh": "扫描来源：X。@ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … 相关场景：智能体。",
-    "summary_en": "Source: X. @ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … Scenarios: agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "agents"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/ZenithYeAI/status/2127552822874960073",
-    "scan_name": "Fere AI 2"
-  },
-  {
-    "id": "daily-2026-12-01-10-belfort-labs-says-bel-0-",
-    "date": "2026-12-01",
-    "title_zh": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today（来自 X）",
-    "title_en": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today (via X)",
-    "summary_zh": "扫描来源：X。@doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… 相关场景：研究检索。",
-    "summary_en": "Source: X. @doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/doyun_dev_kor/status/2127502930454761739",
-    "scan_name": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today"
-  },
-  {
-    "id": "daily-2026-12-01-11-meat-livestock-australia",
-    "date": "2026-12-01",
-    "title_zh": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers （来自 X）",
-    "title_en": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers  (via X)",
-    "summary_zh": "扫描来源：X。@Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… 相关场景：研究检索。",
-    "summary_en": "Source: X. @Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/Sprayflyr/status/2127501115973661096",
-    "scan_name": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers "
-  },
-  {
-    "id": "daily-2026-12-01-12-we-re-live-on-product-hu",
-    "date": "2026-12-01",
-    "title_zh": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C（来自 X）",
-    "title_en": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C (via X)",
-    "summary_zh": "扫描来源：X。@sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… 相关场景：写代码。",
-    "summary_en": "Source: X. @sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/sigship/status/2127453003838025968",
-    "scan_name": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C"
-  },
-  {
-    "id": "daily-2026-12-01-13-sigship-is-live-on-produ",
-    "date": "2026-12-01",
-    "title_zh": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h（来自 X）",
-    "title_en": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h (via X)",
-    "summary_zh": "扫描来源：X。@smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … 相关场景：写代码。",
-    "summary_en": "Source: X. @smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/smitesh_smb/status/2127450639957742017",
-    "scan_name": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h"
   }
 ]
