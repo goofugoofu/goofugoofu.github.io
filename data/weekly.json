@@ -4,36 +4,32 @@
     "week_label_zh": "2026 年第 50 周",
     "week_label_en": "Week 50, 2026",
     "date_range": "2026-12-07 — 2026-12-13",
-    "title_zh": "本周扫描更新（2026-12-09）",
-    "title_en": "Weekly scan update (2026-12-09)",
-    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
-    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
-    "tool_ids": [
-      "deepsite",
-      "runninghub",
-      "higgsfield"
-    ],
+    "title_zh": "本周扫描更新（2026-12-10）",
+    "title_en": "Weekly scan update (2026-12-10)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×1、GitHub×5。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×1, GitHub×5. Reuse as newsletter draft.",
+    "tool_ids": [],
     "highlights_zh": [
-      "Loopback Inbox（来自 Product Hunt）",
-      "Concourse（来自 Product Hunt）",
-      "Triagic（来自 Product Hunt）",
-      "Aux Browser（来自 Product Hunt）",
-      "Makelead（来自 Product Hunt）",
-      "Shotmaxxing（来自 Product Hunt）",
-      "Qwen4-35B-A3B（来自 Hugging Face）",
-      "Qwen4-35B-A3B-GGUF（来自 Hugging Face）"
+      "Switch AI（来自 Product Hunt）",
+      "Nano Banana 3（来自 Product Hunt）",
+      "Slatebox（来自 Product Hunt）",
+      "Haiva Companion（来自 Product Hunt）",
+      "Amnify（来自 Product Hunt）",
+      "Mistral Crashtral（来自 Product Hunt）",
+      "Qwen4-35B-A3B-GSQ-RCO-GGUF（来自 Hugging Face）",
+      "QuarkLocksmithDetect/AI-Engineering-Lab（来自 GitHub）"
     ],
     "highlights_en": [
-      "Loopback Inbox (via Product Hunt)",
-      "Concourse (via Product Hunt)",
-      "Triagic (via Product Hunt)",
-      "Aux Browser (via Product Hunt)",
-      "Makelead (via Product Hunt)",
-      "Shotmaxxing (via Product Hunt)",
-      "Qwen4-35B-A3B (via Hugging Face)",
-      "Qwen4-35B-A3B-GGUF (via Hugging Face)"
+      "Switch AI (via Product Hunt)",
+      "Nano Banana 3 (via Product Hunt)",
+      "Slatebox (via Product Hunt)",
+      "Haiva Companion (via Product Hunt)",
+      "Amnify (via Product Hunt)",
+      "Mistral Crashtral (via Product Hunt)",
+      "Qwen4-35B-A3B-GSQ-RCO-GGUF (via Hugging Face)",
+      "QuarkLocksmithDetect/AI-Engineering-Lab (via GitHub)"
     ],
-    "updated_at": "2026-12-09T00:04:28.938765+00:00"
+    "updated_at": "2026-12-10T00:04:45.780348+00:00"
   },
   {
     "id": "week-2026-w49-scan",

@@ -1,5 +1,188 @@
 [
   {
+    "id": "daily-2026-12-10-1-switch-ai",
+    "date": "2026-12-10",
+    "title_zh": "Switch AI（来自 Product Hunt）",
+    "title_en": "Switch AI (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Your AI agents are now teammates in Slack or Teams 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Your AI agents are now teammates in Slack or Teams Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/switch-11",
+    "scan_name": "Switch AI"
+  },
+  {
+    "id": "daily-2026-12-10-2-nano-banana-3",
+    "date": "2026-12-10",
+    "title_zh": "Nano Banana 3（来自 Product Hunt）",
+    "title_en": "Nano Banana 3 (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Google's image model with 8K output, transparency and layers 相关场景：做图/视频。",
+    "summary_en": "Source: Product Hunt. Google's image model with 8K output, transparency and layers Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/nano-banana-3-6",
+    "scan_name": "Nano Banana 3"
+  },
+  {
+    "id": "daily-2026-12-10-3-slatebox",
+    "date": "2026-12-10",
+    "title_zh": "Slatebox（来自 Product Hunt）",
+    "title_en": "Slatebox (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Free, open-source Miro alternative for teams and agents 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Free, open-source Miro alternative for teams and agents Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/slatebox",
+    "scan_name": "Slatebox"
+  },
+  {
+    "id": "daily-2026-12-10-4-haiva-companion",
+    "date": "2026-12-10",
+    "title_zh": "Haiva Companion（来自 Product Hunt）",
+    "title_en": "Haiva Companion (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Your private AI companion, even offline 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Your private AI companion, even offline Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/haiva",
+    "scan_name": "Haiva Companion"
+  },
+  {
+    "id": "daily-2026-12-10-5-amnify",
+    "date": "2026-12-10",
+    "title_zh": "Amnify（来自 Product Hunt）",
+    "title_en": "Amnify (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。AI agents that find security issues and fix them via PRs 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. AI agents that find security issues and fix them via PRs Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/amnify",
+    "scan_name": "Amnify"
+  },
+  {
+    "id": "daily-2026-12-10-6-mistral-crashtral",
+    "date": "2026-12-10",
+    "title_zh": "Mistral Crashtral（来自 Product Hunt）",
+    "title_en": "Mistral Crashtral (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Mistral's physics model for frontal crash simulation 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Mistral's physics model for frontal crash simulation Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/mistral-7b",
+    "scan_name": "Mistral Crashtral"
+  },
+  {
+    "id": "daily-2026-12-10-7-qwen4-35b-a3b-gsq-rco-gg",
+    "date": "2026-12-10",
+    "title_zh": "Qwen4-35B-A3B-GSQ-RCO-GGUF（来自 Hugging Face）",
+    "title_en": "Qwen4-35B-A3B-GSQ-RCO-GGUF (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈1290. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF 相关场景：做图/视频。",
+    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈1290. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "scan_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF"
+  },
+  {
+    "id": "daily-2026-12-10-8-quarklocksmithdetect-ai-",
+    "date": "2026-12-10",
+    "title_zh": "QuarkLocksmithDetect/AI-Engineering-Lab（来自 GitHub）",
+    "title_en": "QuarkLocksmithDetect/AI-Engineering-Lab (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents. ★117 相关场景：写代码、研究检索。",
+    "summary_en": "Source: GitHub. AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents. ★117 Scenarios: coding, research.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "research"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+    "scan_name": "QuarkLocksmithDetect/AI-Engineering-Lab"
+  },
+  {
+    "id": "daily-2026-12-10-9-patrolninjavelocity-ai-s",
+    "date": "2026-12-10",
+    "title_zh": "PatrolNinjaVelocity/AI-SDK-App-Toolkit（来自 GitHub）",
+    "title_en": "PatrolNinjaVelocity/AI-SDK-App-Toolkit (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents. ★116 相关场景：写代码。",
+    "summary_en": "Source: GitHub. AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents. ★116 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "scan_name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit"
+  },
+  {
+    "id": "daily-2026-12-10-10-navyaccountant-ai-sdk-ty",
+    "date": "2026-12-10",
+    "title_zh": "NavyAccountant/AI-SDK-TypeScript-Toolkit（来自 GitHub）",
+    "title_en": "NavyAccountant/AI-SDK-TypeScript-Toolkit (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116 相关场景：写代码。",
+    "summary_en": "Source: GitHub. AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "scan_name": "NavyAccountant/AI-SDK-TypeScript-Toolkit"
+  },
+  {
+    "id": "daily-2026-12-10-11-raingracklegive-ai-engin",
+    "date": "2026-12-10",
+    "title_zh": "raingracklegive/AI-Engineering-Workshop（来自 GitHub）",
+    "title_en": "raingracklegive/AI-Engineering-Workshop (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents. ★116 相关场景：写代码、智能体、研究检索。",
+    "summary_en": "Source: GitHub. AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents. ★116 Scenarios: coding, agents, research.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "agents",
+      "research"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+    "scan_name": "raingracklegive/AI-Engineering-Workshop"
+  },
+  {
+    "id": "daily-2026-12-10-12-tileareanurture-flux-loc",
+    "date": "2026-12-10",
+    "title_zh": "TileAreaNurture/Flux-Local-Ai（来自 GitHub）",
+    "title_en": "TileAreaNurture/Flux-Local-Ai (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles. ★81 相关场景：写代码。",
+    "summary_en": "Source: GitHub. Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles. ★81 Scenarios: coding.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/TileAreaNurture/Flux-Local-Ai",
+    "scan_name": "TileAreaNurture/Flux-Local-Ai"
+  },
+  {
     "id": "daily-2026-12-09-1-loopback-inbox",
     "date": "2026-12-09",
     "title_zh": "Loopback Inbox（来自 Product Hunt）",
@@ -1352,187 +1535,5 @@
     "source": "GitHub",
     "source_url": "https://github.com/lucidrains/supermimic-pytorch",
     "scan_name": "lucidrains/supermimic-pytorch"
-  },
-  {
-    "id": "daily-2026-12-03-10-steveopen1-artex-ld",
-    "date": "2026-12-03",
-    "title_zh": "steveopen1/artex-ld（来自 GitHub）",
-    "title_en": "steveopen1/artex-ld (via GitHub)",
-    "summary_zh": "扫描来源：GitHub。AI 自主渗透测试平台 —— ARTEX 二开优化版（整合 RuoJi6/ARTEX 与 AntiFox 的证据驱动交付能力） ★16 相关场景：写代码。",
-    "summary_en": "Source: GitHub. AI 自主渗透测试平台 —— ARTEX 二开优化版（整合 RuoJi6/ARTEX 与 AntiFox 的证据驱动交付能力） ★16 Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "GitHub",
-    "source_url": "https://github.com/steveopen1/artex-ld",
-    "scan_name": "steveopen1/artex-ld"
-  },
-  {
-    "id": "daily-2026-12-03-11-fere-ai-2",
-    "date": "2026-12-03",
-    "title_zh": "Fere AI 2（来自 X）",
-    "title_en": "Fere AI 2 (via X)",
-    "summary_zh": "扫描来源：X。@ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … 相关场景：智能体。",
-    "summary_en": "Source: X. @ZenithYeAI: Fere AI 2.0 is not a new company, and it is not a US stock broker. It's a second Product Hunt launch of an on-chain trading-agent catalog — with a … Scenarios: agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "agents"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/ZenithYeAI/status/2127552822874960073",
-    "scan_name": "Fere AI 2"
-  },
-  {
-    "id": "daily-2026-12-03-12-belfort-labs-says-bel-0-",
-    "date": "2026-12-03",
-    "title_zh": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today（来自 X）",
-    "title_en": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today (via X)",
-    "summary_zh": "扫描来源：X。@doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… 相关场景：研究检索。",
-    "summary_en": "Source: X. @doyun_dev_kor: Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today as a research preview.  1. They say your prompt and the answer stay enc… Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/doyun_dev_kor/status/2127502930454761739",
-    "scan_name": "Belfort Labs says Bel-0 is the first end-to-end encrypted LLM, out today"
-  },
-  {
-    "id": "daily-2026-12-03-13-meat-livestock-australia",
-    "date": "2026-12-03",
-    "title_zh": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers （来自 X）",
-    "title_en": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers  (via X)",
-    "summary_zh": "扫描来源：X。@Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… 相关场景：研究检索。",
-    "summary_en": "Source: X. @Sprayflyr: Meat & Livestock Australia has launched MLA IQ, an AI tool that answers producers' questions from tens of thousands of its research documents, linki… Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/Sprayflyr/status/2127501115973661096",
-    "scan_name": "Meat & Livestock Australia has launched MLA IQ, an AI tool that answers "
-  },
-  {
-    "id": "daily-2026-12-03-14-we-re-live-on-product-hu",
-    "date": "2026-12-03",
-    "title_zh": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C（来自 X）",
-    "title_en": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C (via X)",
-    "summary_zh": "扫描来源：X。@sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… 相关场景：写代码。",
-    "summary_en": "Source: X. @sigship: We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, Cursor or Claude Code? Before real users show up:  npx sigship  → GO or NO-GO o… Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/sigship/status/2127453003838025968",
-    "scan_name": "We're live on Product Hunt today 🚀  Shipped an app with Lovable, Bolt, C"
-  },
-  {
-    "id": "daily-2026-12-03-15-sigship-is-live-on-produ",
-    "date": "2026-12-03",
-    "title_zh": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h（来自 X）",
-    "title_en": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h (via X)",
-    "summary_zh": "扫描来源：X。@smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … 相关场景：写代码。",
-    "summary_en": "Source: X. @smitesh_smb: SIGSHIP is live on Product Hunt today 🚀  So many of you came over from here. Thank you 🙏  npx sigship → GO or NO-GO for your AI-built app, before … Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/smitesh_smb/status/2127450639957742017",
-    "scan_name": "SIGSHIP is live on Product Hunt today 🚀  So many of you came over from h"
-  },
-  {
-    "id": "daily-2026-12-03-16-tomorrow-i-m-launching-a",
-    "date": "2026-12-03",
-    "title_zh": "Tomorrow I'm launching AEOtic on Product Hunt（来自 X）",
-    "title_en": "Tomorrow I'm launching AEOtic on Product Hunt (via X)",
-    "summary_zh": "扫描来源：X。@kush0l: Tomorrow I'm launching AEOtic on Product Hunt.  It checks whether AI answer engines like ChatGPT, Perplexity and Google AI Overviews can read and cite … 相关场景：写代码、智能体。",
-    "summary_en": "Source: X. @kush0l: Tomorrow I'm launching AEOtic on Product Hunt.  It checks whether AI answer engines like ChatGPT, Perplexity and Google AI Overviews can read and cite … Scenarios: coding, agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding",
-      "agents"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/kush0l/status/2127433406095257956",
-    "scan_name": "Tomorrow I'm launching AEOtic on Product Hunt"
-  },
-  {
-    "id": "daily-2026-12-03-17-tomorrow-is-launch-day",
-    "date": "2026-12-03",
-    "title_zh": "🚀 Tomorrow is launch day（来自 X）",
-    "title_en": "🚀 Tomorrow is launch day (via X)",
-    "summary_zh": "扫描来源：X。@manalsheded2807: 🚀 Tomorrow is launch day!  On December 1, Potentia takes its next big step on Product Hunt.  500 bilingual simulations. Real-world challenges.… 相关场景：研究检索。",
-    "summary_en": "Source: X. @manalsheded2807: 🚀 Tomorrow is launch day!  On December 1, Potentia takes its next big step on Product Hunt.  500 bilingual simulations. Real-world challenges.… Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/manalsheded2807/status/2127411466672218356",
-    "scan_name": "🚀 Tomorrow is launch day"
-  },
-  {
-    "id": "daily-2026-12-03-18-cadyam-is-live-on-produc",
-    "date": "2026-12-03",
-    "title_zh": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app （来自 X）",
-    "title_en": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app  (via X)",
-    "summary_zh": "扫描来源：X。@codeyam_ai: CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app where you and your AI agent work in the same file: CAD in 2D and 3D, home r… 相关场景：做图/视频、智能体。",
-    "summary_en": "Source: X. @codeyam_ai: CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app where you and your AI agent work in the same file: CAD in 2D and 3D, home r… Scenarios: image-video, agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "image-video",
-      "agents"
-    ],
-    "source": "X",
-    "source_url": "https://x.com/codeyam_ai/status/2127397662580154578",
-    "scan_name": "CadYam is live on Product Hunt  @ProductHunt today 🚀  A free design app "
-  },
-  {
-    "id": "daily-2026-12-02-1-human",
-    "date": "2026-12-02",
-    "title_zh": "Human+（来自 Product Hunt）",
-    "title_en": "Human+ (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。AI roleplay for sales, management & difficult conversations. 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. AI roleplay for sales, management & difficult conversations. Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/human-6",
-    "scan_name": "Human+"
-  },
-  {
-    "id": "daily-2026-12-02-2-aws-quick-docs-sheets-sl",
-    "date": "2026-12-02",
-    "title_zh": "AWS Quick Docs, Sheets & Slides（来自 Product Hunt）",
-    "title_en": "AWS Quick Docs, Sheets & Slides (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Amazon's AI-native alternative to Microsoft Office 相关场景：办公效率。",
-    "summary_en": "Source: Product Hunt. Amazon's AI-native alternative to Microsoft Office Scenarios: office.",
-    "related_tool_ids": [],
-    "tags": [
-      "office"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
-    "scan_name": "AWS Quick Docs, Sheets & Slides"
-  },
-  {
-    "id": "daily-2026-12-02-3-xiaomi-lens-0",
-    "date": "2026-12-02",
-    "title_zh": "Xiaomi-Lens-0（来自 Product Hunt）",
-    "title_en": "Xiaomi-Lens-0 (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。A 4B open model that points to objects at pixel level 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. A 4B open model that points to objects at pixel level Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/xiaomi-lens-0",
-    "scan_name": "Xiaomi-Lens-0"
   }
 ]

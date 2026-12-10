@@ -1,38 +1,14 @@
 [
   {
-    "id": "loopback-inbox",
-    "name_zh": "Loopback Inbox",
-    "name_en": "Loopback Inbox",
-    "url": "https://www.producthunt.com/products/loopback-inbox",
-    "scenarios": [
-      "agents"
-    ],
-    "one_liner_zh": "One inbox for every agent you run",
-    "one_liner_en": "One inbox for every agent you run",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Product Hunt"
-    ],
-    "launched_or_updated_at": "2026-12-08",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "concourse",
-    "name_zh": "Concourse",
-    "name_en": "Concourse",
-    "url": "https://www.producthunt.com/products/concourse-2",
+    "id": "switch-ai",
+    "name_zh": "Switch AI",
+    "name_en": "Switch AI",
+    "url": "https://www.producthunt.com/products/switch-11",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Build proactive finance AI agents on your data",
-    "one_liner_en": "Build proactive finance AI agents on your data",
+    "one_liner_zh": "Your AI agents are now teammates in Slack or Teams",
+    "one_liner_en": "Your AI agents are now teammates in Slack or Teams",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -41,22 +17,46 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "triagic",
-    "name_zh": "Triagic",
-    "name_en": "Triagic",
-    "url": "https://www.producthunt.com/products/triagic",
+    "id": "nano-banana-3",
+    "name_zh": "Nano Banana 3",
+    "name_en": "Nano Banana 3",
+    "url": "https://www.producthunt.com/products/nano-banana-3-6",
+    "scenarios": [
+      "image-video"
+    ],
+    "one_liner_zh": "Google's image model with 8K output, transparency and layers",
+    "one_liner_en": "Google's image model with 8K output, transparency and layers",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Product Hunt"
+    ],
+    "launched_or_updated_at": "2026-12-09",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "slatebox",
+    "name_zh": "Slatebox",
+    "name_en": "Slatebox",
+    "url": "https://www.producthunt.com/products/slatebox",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "AI that investigates support tickets on your own systems.",
-    "one_liner_en": "AI that investigates support tickets on your own systems.",
+    "one_liner_zh": "Free, open-source Miro alternative for teams and agents",
+    "one_liner_en": "Free, open-source Miro alternative for teams and agents",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -65,22 +65,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "aux-browser",
-    "name_zh": "Aux Browser",
-    "name_en": "Aux Browser",
-    "url": "https://www.producthunt.com/products/aux-browser",
+    "id": "haiva-companion",
+    "name_zh": "Haiva Companion",
+    "name_en": "Haiva Companion",
+    "url": "https://www.producthunt.com/products/haiva",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "The browser built for you and your agents",
-    "one_liner_en": "The browser built for you and your agents",
+    "one_liner_zh": "Your private AI companion, even offline",
+    "one_liner_en": "Your private AI companion, even offline",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -89,22 +89,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "makelead",
-    "name_zh": "Makelead",
-    "name_en": "Makelead",
-    "url": "https://www.producthunt.com/products/makelead",
+    "id": "amnify",
+    "name_zh": "Amnify",
+    "name_en": "Amnify",
+    "url": "https://www.producthunt.com/products/amnify",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "The AI sales rep that books meetings for you",
-    "one_liner_en": "The AI sales rep that books meetings for you",
+    "one_liner_zh": "AI agents that find security issues and fix them via PRs",
+    "one_liner_en": "AI agents that find security issues and fix them via PRs",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -113,22 +113,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "shotmaxxing",
-    "name_zh": "Shotmaxxing",
-    "name_en": "Shotmaxxing",
-    "url": "https://www.producthunt.com/products/shotmaxxing",
+    "id": "mistral-crashtral",
+    "name_zh": "Mistral Crashtral",
+    "name_en": "Mistral Crashtral",
+    "url": "https://www.producthunt.com/products/mistral-7b",
     "scenarios": [
-      "agents"
+      "research"
     ],
-    "one_liner_zh": "The screen recorder for your AI agent to film demos",
-    "one_liner_en": "The screen recorder for your AI agent to film demos",
+    "one_liner_zh": "Mistral's physics model for frontal crash simulation",
+    "one_liner_en": "Mistral's physics model for frontal crash simulation",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -137,7 +137,7 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -151,8 +151,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈6981. Full id: Qwen/Qwen4-35B-A3B",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈6981. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈7515. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈7515. Full id: Qwen/Qwen4-35B-A3B",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -161,7 +161,7 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -175,8 +175,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2697. Full id: unsloth/Qwen4-35B-A3B-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2697. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈3015. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈3015. Full id: unsloth/Qwen4-35B-A3B-GGUF",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -185,31 +185,7 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-08",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "ergo",
-    "name_zh": "Ergo",
-    "name_en": "Ergo",
-    "url": "https://huggingface.co/Amazon-FMR/Ergo",
-    "scenarios": [
-      "research"
-    ],
-    "one_liner_zh": "Trending HF model (text-generation), likes≈2724. Full id: Amazon-FMR/Ergo",
-    "one_liner_en": "Trending HF model (text-generation), likes≈2724. Full id: Amazon-FMR/Ergo",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Hugging Face"
-    ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -223,8 +199,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈1670. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈1670. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2066. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2066. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -233,7 +209,31 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "qwen4-35b-a3b-gsq-rco-gguf",
+    "name_zh": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "name_en": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "scenarios": [
+      "image-video"
+    ],
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈1290. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈1290. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Hugging Face"
+    ],
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -247,8 +247,8 @@
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard",
-    "one_liner_en": "Popular HF Space (docker), likes≈14168. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_zh": "Popular HF Space (docker), likes≈14169. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_en": "Popular HF Space (docker), likes≈14169. id=open-llm-leaderboard/open_llm_leaderboard",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -257,23 +257,23 @@
     "sources": [
       "Hugging Face Spaces"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "agentdream",
-    "name_zh": "mvplab-ai/agentdream",
-    "name_en": "mvplab-ai/agentdream",
-    "url": "https://github.com/mvplab-ai/agentdream",
+    "id": "ai-engineering-lab",
+    "name_zh": "QuarkLocksmithDetect/AI-Engineering-Lab",
+    "name_en": "QuarkLocksmithDetect/AI-Engineering-Lab",
+    "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
     "scenarios": [
       "coding",
-      "agents"
+      "research"
     ],
-    "one_liner_zh": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong no",
-    "one_liner_en": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong no",
+    "one_liner_zh": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents. ★117",
+    "one_liner_en": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents. ★117",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -282,22 +282,22 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "deadline-resp-tracker-ai",
-    "name_zh": "HellduskAurora/Deadline-resp-Tracker-AI",
-    "name_en": "HellduskAurora/Deadline-resp-Tracker-AI",
-    "url": "https://github.com/HellduskAurora/Deadline-resp-Tracker-AI",
+    "id": "ai-sdk-app-toolkit",
+    "name_zh": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "name_en": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+    "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
     "scenarios": [
       "coding"
     ],
-    "one_liner_zh": "📅 AI-powered academic deadline assistant that uses Gemini Vision to extract assignments, exams, projects & submission da",
-    "one_liner_en": "📅 AI-powered academic deadline assistant that uses Gemini Vision to extract assignments, exams, projects & submission da",
+    "one_liner_zh": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents. ★116",
+    "one_liner_en": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents. ★116",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -306,22 +306,22 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "free-ai-api",
-    "name_zh": "zhou2040321-prog/free-ai-api",
-    "name_en": "zhou2040321-prog/free-ai-api",
-    "url": "https://github.com/zhou2040321-prog/free-ai-api",
+    "id": "ai-sdk-typescript-toolkit",
+    "name_zh": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "name_en": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+    "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
     "scenarios": [
       "coding"
     ],
-    "one_liner_zh": "Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★35",
-    "one_liner_en": "Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口 ★35",
+    "one_liner_zh": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116",
+    "one_liner_en": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -330,22 +330,24 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "qe",
-    "name_zh": "haschka/qe",
-    "name_en": "haschka/qe",
-    "url": "https://github.com/haschka/qe",
+    "id": "ai-engineering-workshop",
+    "name_zh": "raingracklegive/AI-Engineering-Workshop",
+    "name_en": "raingracklegive/AI-Engineering-Workshop",
+    "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
     "scenarios": [
-      "coding"
+      "coding",
+      "agents",
+      "research"
     ],
-    "one_liner_zh": "A CPU Only Inference Engine for Qwen3.8-flash-next ★33",
-    "one_liner_en": "A CPU Only Inference Engine for Qwen3.8-flash-next ★33",
+    "one_liner_zh": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents. ★116",
+    "one_liner_en": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents. ★116",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -354,7 +356,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-08",
+    "launched_or_updated_at": "2026-12-09",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
