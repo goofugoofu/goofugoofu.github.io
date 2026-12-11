@@ -4,32 +4,37 @@
     "week_label_zh": "2026 年第 50 周",
     "week_label_en": "Week 50, 2026",
     "date_range": "2026-12-07 — 2026-12-13",
-    "title_zh": "本周扫描更新（2026-12-10）",
-    "title_en": "Weekly scan update (2026-12-10)",
-    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×1、GitHub×5。可作通讯草稿。",
-    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×1, GitHub×5. Reuse as newsletter draft.",
-    "tool_ids": [],
+    "title_zh": "本周扫描更新（2026-12-11）",
+    "title_en": "Weekly scan update (2026-12-11)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×3、Hugging Face Spaces×2、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×3, Hugging Face Spaces×2, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "gemini",
+      "deepsite",
+      "runninghub",
+      "higgsfield"
+    ],
     "highlights_zh": [
-      "Switch AI（来自 Product Hunt）",
-      "Nano Banana 3（来自 Product Hunt）",
-      "Slatebox（来自 Product Hunt）",
-      "Haiva Companion（来自 Product Hunt）",
-      "Amnify（来自 Product Hunt）",
-      "Mistral Crashtral（来自 Product Hunt）",
-      "Qwen4-35B-A3B-GSQ-RCO-GGUF（来自 Hugging Face）",
-      "QuarkLocksmithDetect/AI-Engineering-Lab（来自 GitHub）"
+      "Gemini Minis（来自 Product Hunt）",
+      "Paranormal Activity Monitor（来自 Product Hunt）",
+      "Mantle | Funding Round Calculator（来自 Product Hunt）",
+      "MiniMax Code（来自 Product Hunt）",
+      "Tavus PAL Portal（来自 Product Hunt）",
+      "Bond（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Hugging Face）",
+      "Qwen4-35B-A3B-GGUF（来自 Hugging Face）"
     ],
     "highlights_en": [
-      "Switch AI (via Product Hunt)",
-      "Nano Banana 3 (via Product Hunt)",
-      "Slatebox (via Product Hunt)",
-      "Haiva Companion (via Product Hunt)",
-      "Amnify (via Product Hunt)",
-      "Mistral Crashtral (via Product Hunt)",
-      "Qwen4-35B-A3B-GSQ-RCO-GGUF (via Hugging Face)",
-      "QuarkLocksmithDetect/AI-Engineering-Lab (via GitHub)"
+      "Gemini Minis (via Product Hunt)",
+      "Paranormal Activity Monitor (via Product Hunt)",
+      "Mantle | Funding Round Calculator (via Product Hunt)",
+      "MiniMax Code (via Product Hunt)",
+      "Tavus PAL Portal (via Product Hunt)",
+      "Bond (via Product Hunt)",
+      "Qwen4-35B-A3B (via Hugging Face)",
+      "Qwen4-35B-A3B-GGUF (via Hugging Face)"
     ],
-    "updated_at": "2026-12-10T00:04:45.780348+00:00"
+    "updated_at": "2026-12-11T00:06:40.574388+00:00"
   },
   {
     "id": "week-2026-w49-scan",

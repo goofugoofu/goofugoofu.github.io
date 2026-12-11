@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -10,8 +10,8 @@
       "count": 6
     },
     "github": {
-      "status": "live",
-      "count": 6
+      "status": "error: HTTP Error 403: rate limit exceeded",
+      "count": 0
     },
     "x_twitter": {
       "status": "live (8 hits; file:8 from x_hits.json; api:skipped (no X_BEARER_TOKEN))",
@@ -31,16 +31,16 @@
     }
   },
   "counts": {
-    "raw": 30,
-    "deduped": 28,
-    "daily_written": 12,
-    "suggestions": 15
+    "raw": 24,
+    "deduped": 22,
+    "daily_written": 21,
+    "suggestions": 11
   },
   "sample_titles": [
-    "Switch AI (via Product Hunt)",
-    "Nano Banana 3 (via Product Hunt)",
-    "Slatebox (via Product Hunt)",
-    "Haiva Companion (via Product Hunt)",
-    "Amnify (via Product Hunt)"
+    "Gemini Minis (via Product Hunt)",
+    "Paranormal Activity Monitor (via Product Hunt)",
+    "Mantle | Funding Round Calculator (via Product Hunt)",
+    "MiniMax Code (via Product Hunt)",
+    "Tavus PAL Portal (via Product Hunt)"
   ]
 }
