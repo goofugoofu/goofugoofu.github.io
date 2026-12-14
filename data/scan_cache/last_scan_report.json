@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -10,8 +10,8 @@
       "count": 6
     },
     "github": {
-      "status": "error: HTTP Error 403: rate limit exceeded",
-      "count": 0
+      "status": "live",
+      "count": 6
     },
     "x_twitter": {
       "status": "live (8 hits; file:8 from x_hits.json; api:skipped (no X_BEARER_TOKEN))",
@@ -31,16 +31,16 @@
     }
   },
   "counts": {
-    "raw": 24,
-    "deduped": 22,
-    "daily_written": 21,
-    "suggestions": 11
+    "raw": 30,
+    "deduped": 28,
+    "daily_written": 28,
+    "suggestions": 15
   },
   "sample_titles": [
-    "Gemini Minis (via Product Hunt)",
-    "Paranormal Activity Monitor (via Product Hunt)",
-    "Mantle | Funding Round Calculator (via Product Hunt)",
-    "MiniMax Code (via Product Hunt)",
-    "Tavus PAL Portal (via Product Hunt)"
+    "LocalBrief (via Product Hunt)",
+    "Aucert (via Product Hunt)",
+    "ArtifactKit (via Product Hunt)",
+    "Gemini Transcribe 1 & Live 1 (via Product Hunt)",
+    "BrewPing (via Product Hunt)"
   ]
 }

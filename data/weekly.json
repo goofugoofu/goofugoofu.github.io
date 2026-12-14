@@ -1,5 +1,42 @@
 [
   {
+    "id": "week-2026-w51-scan",
+    "week_label_zh": "2026 年第 51 周",
+    "week_label_en": "Week 51, 2026",
+    "date_range": "2026-12-14 — 2026-12-20",
+    "title_zh": "本周扫描更新（2026-12-14）",
+    "title_en": "Weekly scan update (2026-12-14)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×4、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×4, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "gemini",
+      "deepsite",
+      "runninghub",
+      "higgsfield"
+    ],
+    "highlights_zh": [
+      "LocalBrief（来自 Product Hunt）",
+      "Aucert（来自 Product Hunt）",
+      "ArtifactKit（来自 Product Hunt）",
+      "Gemini Transcribe 1 & Live 1（来自 Product Hunt）",
+      "BrewPing（来自 Product Hunt）",
+      "Google MedGemma 2（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Hugging Face）",
+      "Qwen4-35B-A3B-GSQ-RCO-GGUF（来自 Hugging Face）"
+    ],
+    "highlights_en": [
+      "LocalBrief (via Product Hunt)",
+      "Aucert (via Product Hunt)",
+      "ArtifactKit (via Product Hunt)",
+      "Gemini Transcribe 1 & Live 1 (via Product Hunt)",
+      "BrewPing (via Product Hunt)",
+      "Google MedGemma 2 (via Product Hunt)",
+      "Qwen4-35B-A3B (via Hugging Face)",
+      "Qwen4-35B-A3B-GSQ-RCO-GGUF (via Hugging Face)"
+    ],
+    "updated_at": "2026-12-14T00:08:40.134710+00:00"
+  },
+  {
     "id": "week-2026-w50-scan",
     "week_label_zh": "2026 年第 50 周",
     "week_label_en": "Week 50, 2026",
