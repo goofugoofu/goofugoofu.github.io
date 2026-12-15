@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -33,14 +33,14 @@
   "counts": {
     "raw": 30,
     "deduped": 28,
-    "daily_written": 28,
+    "daily_written": 8,
     "suggestions": 15
   },
   "sample_titles": [
-    "LocalBrief (via Product Hunt)",
-    "Aucert (via Product Hunt)",
-    "ArtifactKit (via Product Hunt)",
-    "Gemini Transcribe 1 & Live 1 (via Product Hunt)",
-    "BrewPing (via Product Hunt)"
+    "Doc2Doodle (via Product Hunt)",
+    "Voyager (via Product Hunt)",
+    "Brandy (via Product Hunt)",
+    "Enio (via Product Hunt)",
+    "Website Conversion Audit (via Product Hunt)"
   ]
 }

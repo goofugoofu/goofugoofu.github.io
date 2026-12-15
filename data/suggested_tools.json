@@ -1,14 +1,14 @@
 [
   {
-    "id": "localbrief",
-    "name_zh": "LocalBrief",
-    "name_en": "LocalBrief",
-    "url": "https://www.producthunt.com/products/localbrief",
+    "id": "doc2doodle",
+    "name_zh": "Doc2Doodle",
+    "name_en": "Doc2Doodle",
+    "url": "https://www.producthunt.com/products/doc2doodle",
     "scenarios": [
-      "office"
+      "image-video"
     ],
-    "one_liner_zh": "100% offline AI meeting recorder & studio for iPhone & Mac",
-    "one_liner_en": "100% offline AI meeting recorder & studio for iPhone & Mac",
+    "one_liner_zh": "Turn any document into an AI explainer video in minutes",
+    "one_liner_en": "Turn any document into an AI explainer video in minutes",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -17,22 +17,46 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "aucert",
-    "name_zh": "Aucert",
-    "name_en": "Aucert",
-    "url": "https://www.producthunt.com/products/aucert",
+    "id": "voyager",
+    "name_zh": "Voyager",
+    "name_en": "Voyager",
+    "url": "https://www.producthunt.com/products/voyager-8",
+    "scenarios": [
+      "image-video"
+    ],
+    "one_liner_zh": "The AI studio for video, animation, music and 3D",
+    "one_liner_en": "The AI studio for video, animation, music and 3D",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Product Hunt"
+    ],
+    "launched_or_updated_at": "2026-12-14",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "brandy",
+    "name_zh": "Brandy",
+    "name_en": "Brandy",
+    "url": "https://www.producthunt.com/products/brandy-6",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Expert AI agents that verify every mobile release",
-    "one_liner_en": "Expert AI agents that verify every mobile release",
+    "one_liner_zh": "See what ChatGPT, Gemini and Perplexity say about you",
+    "one_liner_en": "See what ChatGPT, Gemini and Perplexity say about you",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -41,22 +65,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "artifactkit",
-    "name_zh": "ArtifactKit",
-    "name_en": "ArtifactKit",
-    "url": "https://www.producthunt.com/products/artifactkit",
+    "id": "enio",
+    "name_zh": "Enio",
+    "name_en": "Enio",
+    "url": "https://www.producthunt.com/products/enio",
     "scenarios": [
       "agents"
     ],
-    "one_liner_zh": "One home for the artifacts you make with any AI agent",
-    "one_liner_en": "One home for the artifacts you make with any AI agent",
+    "one_liner_zh": "A local AI agent that does things on your computer",
+    "one_liner_en": "A local AI agent that does things on your computer",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -65,22 +89,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "gemini-transcribe-1-live-1",
-    "name_zh": "Gemini Transcribe 1 & Live 1",
-    "name_en": "Gemini Transcribe 1 & Live 1",
-    "url": "https://www.producthunt.com/products/gemini-6",
+    "id": "website-conversion-audit",
+    "name_zh": "Website Conversion Audit",
+    "name_en": "Website Conversion Audit",
+    "url": "https://www.producthunt.com/products/website-conversion-audit",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Google's speech-to-text for live calls and long recordings",
-    "one_liner_en": "Google's speech-to-text for live calls and long recordings",
+    "one_liner_zh": "Find where your site loses conversions (5 minutes AI audit).",
+    "one_liner_en": "Find where your site loses conversions (5 minutes AI audit).",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -89,46 +113,22 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "brewping",
-    "name_zh": "BrewPing",
-    "name_en": "BrewPing",
-    "url": "https://www.producthunt.com/products/brewping",
-    "scenarios": [
-      "coding"
-    ],
-    "one_liner_zh": "Control coding agents from your phone over your LAN",
-    "one_liner_en": "Control coding agents from your phone over your LAN",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Product Hunt"
-    ],
-    "launched_or_updated_at": "2026-12-13",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "google-medgemma-2",
-    "name_zh": "Google MedGemma 2",
-    "name_en": "Google MedGemma 2",
-    "url": "https://www.producthunt.com/products/google",
+    "id": "google-antigravity-v2-39-0",
+    "name_zh": "Google Antigravity v2.39.0",
+    "name_en": "Google Antigravity v2.39.0",
+    "url": "https://www.producthunt.com/products/google-antigravity",
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Google's open health AI model that runs on a phone",
-    "one_liner_en": "Google's open health AI model that runs on a phone",
+    "one_liner_zh": "Fork conversations and bring your own Gemini API key",
+    "one_liner_en": "Fork conversations and bring your own Gemini API key",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -137,7 +137,7 @@
     "sources": [
       "Product Hunt"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -151,8 +151,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈9274. Full id: Qwen/Qwen4-35B-A3B",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈9274. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈9597. Full id: Qwen/Qwen4-35B-A3B",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈9597. Full id: Qwen/Qwen4-35B-A3B",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -161,22 +161,22 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
     "_suggested_by_scan": true
   },
   {
-    "id": "qwen4-35b-a3b-gsq-rco-gguf",
-    "name_zh": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "name_en": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "id": "deepseek-v4-1-flash-1214",
+    "name_zh": "DeepSeek-V4.1-Flash-1214",
+    "name_en": "DeepSeek-V4.1-Flash-1214",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈2071. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈2071. Full id: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈1940. Full id: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈1940. Full id: deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -185,31 +185,7 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-13",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "qwen4-35b-a3b-gguf",
-    "name_zh": "Qwen4-35B-A3B-GGUF",
-    "name_en": "Qwen4-35B-A3B-GGUF",
-    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-    "scenarios": [
-      "image-video"
-    ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈3752. Full id: unsloth/Qwen4-35B-A3B-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈3752. Full id: unsloth/Qwen4-35B-A3B-GGUF",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "Hugging Face"
-    ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -223,8 +199,8 @@
     "scenarios": [
       "image-video"
     ],
-    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈3452. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "one_liner_en": "Trending HF model (image-text-to-text), likes≈3452. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈3612. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈3612. Full id: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -233,7 +209,31 @@
     "sources": [
       "Hugging Face"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "qwen4-35b-a3b-gguf",
+    "name_zh": "Qwen4-35B-A3B-GGUF",
+    "name_en": "Qwen4-35B-A3B-GGUF",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "scenarios": [
+      "image-video"
+    ],
+    "one_liner_zh": "Trending HF model (image-text-to-text), likes≈3873. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "one_liner_en": "Trending HF model (image-text-to-text), likes≈3873. Full id: unsloth/Qwen4-35B-A3B-GGUF",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "Hugging Face"
+    ],
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -247,8 +247,8 @@
     "scenarios": [
       "research"
     ],
-    "one_liner_zh": "Popular HF Space (docker), likes≈14176. id=open-llm-leaderboard/open_llm_leaderboard",
-    "one_liner_en": "Popular HF Space (docker), likes≈14176. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_zh": "Popular HF Space (docker), likes≈14177. id=open-llm-leaderboard/open_llm_leaderboard",
+    "one_liner_en": "Popular HF Space (docker), likes≈14177. id=open-llm-leaderboard/open_llm_leaderboard",
     "use_when_zh": "（待编辑）适合该工具定位的场景。",
     "use_when_en": "(todo) When this tool’s positioning fits.",
     "avoid_when_zh": "（待编辑）明确不适合的情况。",
@@ -257,7 +257,7 @@
     "sources": [
       "Hugging Face Spaces"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -281,7 +281,32 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
+    "is_new_this_week": true,
+    "sponsored": false,
+    "affiliate_url": null,
+    "_suggested_by_scan": true
+  },
+  {
+    "id": "a0lite",
+    "name_zh": "agent0ai/a0lite",
+    "name_en": "agent0ai/a0lite",
+    "url": "https://github.com/agent0ai/a0lite",
+    "scenarios": [
+      "coding",
+      "agents"
+    ],
+    "one_liner_zh": "Agent Zero Lite - the most efficient AI agent. ★134",
+    "one_liner_en": "Agent Zero Lite - the most efficient AI agent. ★134",
+    "use_when_zh": "（待编辑）适合该工具定位的场景。",
+    "use_when_en": "(todo) When this tool’s positioning fits.",
+    "avoid_when_zh": "（待编辑）明确不适合的情况。",
+    "avoid_when_en": "(todo) When it is a poor fit.",
+    "pricing": "free",
+    "sources": [
+      "GitHub"
+    ],
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -306,7 +331,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,
@@ -330,31 +355,7 @@
     "sources": [
       "GitHub"
     ],
-    "launched_or_updated_at": "2026-12-13",
-    "is_new_this_week": true,
-    "sponsored": false,
-    "affiliate_url": null,
-    "_suggested_by_scan": true
-  },
-  {
-    "id": "ai-sdk-typescript-toolkit",
-    "name_zh": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
-    "name_en": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
-    "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-    "scenarios": [
-      "coding"
-    ],
-    "one_liner_zh": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116",
-    "one_liner_en": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents. ★116",
-    "use_when_zh": "（待编辑）适合该工具定位的场景。",
-    "use_when_en": "(todo) When this tool’s positioning fits.",
-    "avoid_when_zh": "（待编辑）明确不适合的情况。",
-    "avoid_when_en": "(todo) When it is a poor fit.",
-    "pricing": "free",
-    "sources": [
-      "GitHub"
-    ],
-    "launched_or_updated_at": "2026-12-13",
+    "launched_or_updated_at": "2026-12-14",
     "is_new_this_week": true,
     "sponsored": false,
     "affiliate_url": null,

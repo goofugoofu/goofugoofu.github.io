@@ -1,5 +1,126 @@
 [
   {
+    "id": "daily-2026-12-15-1-doc2doodle",
+    "date": "2026-12-15",
+    "title_zh": "Doc2Doodle（来自 Product Hunt）",
+    "title_en": "Doc2Doodle (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Turn any document into an AI explainer video in minutes 相关场景：做图/视频。",
+    "summary_en": "Source: Product Hunt. Turn any document into an AI explainer video in minutes Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/doc2doodle",
+    "scan_name": "Doc2Doodle"
+  },
+  {
+    "id": "daily-2026-12-15-2-voyager",
+    "date": "2026-12-15",
+    "title_zh": "Voyager（来自 Product Hunt）",
+    "title_en": "Voyager (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。The AI studio for video, animation, music and 3D 相关场景：做图/视频。",
+    "summary_en": "Source: Product Hunt. The AI studio for video, animation, music and 3D Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/voyager-8",
+    "scan_name": "Voyager"
+  },
+  {
+    "id": "daily-2026-12-15-3-brandy",
+    "date": "2026-12-15",
+    "title_zh": "Brandy（来自 Product Hunt）",
+    "title_en": "Brandy (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。See what ChatGPT, Gemini and Perplexity say about you 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. See what ChatGPT, Gemini and Perplexity say about you Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/brandy-6",
+    "scan_name": "Brandy"
+  },
+  {
+    "id": "daily-2026-12-15-4-enio",
+    "date": "2026-12-15",
+    "title_zh": "Enio（来自 Product Hunt）",
+    "title_en": "Enio (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。A local AI agent that does things on your computer 相关场景：智能体。",
+    "summary_en": "Source: Product Hunt. A local AI agent that does things on your computer Scenarios: agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "agents"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/enio",
+    "scan_name": "Enio"
+  },
+  {
+    "id": "daily-2026-12-15-5-website-conversion-audit",
+    "date": "2026-12-15",
+    "title_zh": "Website Conversion Audit（来自 Product Hunt）",
+    "title_en": "Website Conversion Audit (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Find where your site loses conversions (5 minutes AI audit). 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Find where your site loses conversions (5 minutes AI audit). Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/website-conversion-audit",
+    "scan_name": "Website Conversion Audit"
+  },
+  {
+    "id": "daily-2026-12-15-6-google-antigravity-v2-39",
+    "date": "2026-12-15",
+    "title_zh": "Google Antigravity v2.39.0（来自 Product Hunt）",
+    "title_en": "Google Antigravity v2.39.0 (via Product Hunt)",
+    "summary_zh": "扫描来源：Product Hunt。Fork conversations and bring your own Gemini API key 相关场景：研究检索。",
+    "summary_en": "Source: Product Hunt. Fork conversations and bring your own Gemini API key Scenarios: research.",
+    "related_tool_ids": [],
+    "tags": [
+      "research"
+    ],
+    "source": "Product Hunt",
+    "source_url": "https://www.producthunt.com/products/google-antigravity",
+    "scan_name": "Google Antigravity v2.39.0"
+  },
+  {
+    "id": "daily-2026-12-15-7-deepseek-v4-1-flash-1214",
+    "date": "2026-12-15",
+    "title_zh": "DeepSeek-V4.1-Flash-1214（来自 Hugging Face）",
+    "title_en": "DeepSeek-V4.1-Flash-1214 (via Hugging Face)",
+    "summary_zh": "扫描来源：Hugging Face。Trending HF model (image-text-to-text), likes≈1940. Full id: deepseek-ai/DeepSeek-V4.1-Flash-1214 相关场景：做图/视频。",
+    "summary_en": "Source: Hugging Face. Trending HF model (image-text-to-text), likes≈1940. Full id: deepseek-ai/DeepSeek-V4.1-Flash-1214 Scenarios: image-video.",
+    "related_tool_ids": [],
+    "tags": [
+      "image-video"
+    ],
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "scan_name": "DeepSeek-V4.1-Flash-1214"
+  },
+  {
+    "id": "daily-2026-12-15-8-agent0ai-a0lite",
+    "date": "2026-12-15",
+    "title_zh": "agent0ai/a0lite（来自 GitHub）",
+    "title_en": "agent0ai/a0lite (via GitHub)",
+    "summary_zh": "扫描来源：GitHub。Agent Zero Lite - the most efficient AI agent. ★134 相关场景：写代码、智能体。",
+    "summary_en": "Source: GitHub. Agent Zero Lite - the most efficient AI agent. ★134 Scenarios: coding, agents.",
+    "related_tool_ids": [],
+    "tags": [
+      "coding",
+      "agents"
+    ],
+    "source": "GitHub",
+    "source_url": "https://github.com/agent0ai/a0lite",
+    "scan_name": "agent0ai/a0lite"
+  },
+  {
     "id": "daily-2026-12-14-1-localbrief",
     "date": "2026-12-14",
     "title_zh": "LocalBrief（来自 Product Hunt）",
@@ -1418,126 +1539,5 @@
     "source": "Product Hunt",
     "source_url": "https://www.producthunt.com/products/postproxy",
     "scan_name": "Postproxy Ads"
-  },
-  {
-    "id": "daily-2026-12-08-4-opaline",
-    "date": "2026-12-08",
-    "title_zh": "Opaline（来自 Product Hunt）",
-    "title_en": "Opaline (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Local analytics for Claude Code, Codex and Antigravity 相关场景：写代码。",
-    "summary_en": "Source: Product Hunt. Local analytics for Claude Code, Codex and Antigravity Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/rudel",
-    "scan_name": "Opaline"
-  },
-  {
-    "id": "daily-2026-12-08-5-hippo",
-    "date": "2026-12-08",
-    "title_zh": "HippO（来自 Product Hunt）",
-    "title_en": "HippO (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Your workstation's AI coding agents, in your pocket 相关场景：写代码。",
-    "summary_en": "Source: Product Hunt. Your workstation's AI coding agents, in your pocket Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/hippo-3",
-    "scan_name": "HippO"
-  },
-  {
-    "id": "daily-2026-12-08-6-ante",
-    "date": "2026-12-08",
-    "title_zh": "Ante（来自 Product Hunt）",
-    "title_en": "Ante (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The knowledge base for the AI era 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. The knowledge base for the AI era Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/ante-3",
-    "scan_name": "Ante"
-  },
-  {
-    "id": "daily-2026-12-07-1-nibbu",
-    "date": "2026-12-07",
-    "title_zh": "Nibbu（来自 Product Hunt）",
-    "title_en": "Nibbu (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。A Dynamic Island for every Mac, with Claude Code inside 相关场景：写代码。",
-    "summary_en": "Source: Product Hunt. A Dynamic Island for every Mac, with Claude Code inside Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/nibbu",
-    "scan_name": "Nibbu"
-  },
-  {
-    "id": "daily-2026-12-07-2-human-required",
-    "date": "2026-12-07",
-    "title_zh": "Human Required（来自 Product Hunt）",
-    "title_en": "Human Required (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。Human Required is a Mac focus app for AI coding 相关场景：写代码。",
-    "summary_en": "Source: Product Hunt. Human Required is a Mac focus app for AI coding Scenarios: coding.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/human-required",
-    "scan_name": "Human Required"
-  },
-  {
-    "id": "daily-2026-12-07-3-mira",
-    "date": "2026-12-07",
-    "title_zh": "Mira（来自 Product Hunt）",
-    "title_en": "Mira (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The agent workspace for builders who can't stop shipping 相关场景：智能体。",
-    "summary_en": "Source: Product Hunt. The agent workspace for builders who can't stop shipping Scenarios: agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "agents"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/mirasim",
-    "scan_name": "Mira"
-  },
-  {
-    "id": "daily-2026-12-07-4-qwen4-35b-a3b",
-    "date": "2026-12-07",
-    "title_zh": "Qwen4-35B-A3B（来自 Product Hunt）",
-    "title_en": "Qwen4-35B-A3B (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。The first open-weight Qwen4 model built for local setups 相关场景：研究检索。",
-    "summary_en": "Source: Product Hunt. The first open-weight Qwen4 model built for local setups Scenarios: research.",
-    "related_tool_ids": [],
-    "tags": [
-      "research"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/qwen3",
-    "scan_name": "Qwen4-35B-A3B"
-  },
-  {
-    "id": "daily-2026-12-07-5-dl-new",
-    "date": "2026-12-07",
-    "title_zh": "dl.new（来自 Product Hunt）",
-    "title_en": "dl.new (via Product Hunt)",
-    "summary_zh": "扫描来源：Product Hunt。A router with a flat bill for your coding agent 相关场景：写代码、智能体。",
-    "summary_en": "Source: Product Hunt. A router with a flat bill for your coding agent Scenarios: coding, agents.",
-    "related_tool_ids": [],
-    "tags": [
-      "coding",
-      "agents"
-    ],
-    "source": "Product Hunt",
-    "source_url": "https://www.producthunt.com/products/dl-new",
-    "scan_name": "dl.new"
   }
 ]
