@@ -4,32 +4,37 @@
     "week_label_zh": "2026 年第 51 周",
     "week_label_en": "Week 51, 2026",
     "date_range": "2026-12-14 — 2026-12-20",
-    "title_zh": "本周扫描更新（2026-12-15）",
-    "title_en": "Weekly scan update (2026-12-15)",
-    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×1、GitHub×1。可作通讯草稿。",
-    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×1, GitHub×1. Reuse as newsletter draft.",
-    "tool_ids": [],
+    "title_zh": "本周扫描更新（2026-12-16）",
+    "title_en": "Weekly scan update (2026-12-16)",
+    "intro_zh": "自动扫描写入。今日来源统计：Product Hunt×6、Hugging Face×3、Hugging Face Spaces×2、GitHub×6、X×8、RunningHub×1、Higgsfield×1。可作通讯草稿。",
+    "intro_en": "Auto-scan write-up. Today's source counts: Product Hunt×6, Hugging Face×3, Hugging Face Spaces×2, GitHub×6, X×8, RunningHub×1, Higgsfield×1. Reuse as newsletter draft.",
+    "tool_ids": [
+      "claude",
+      "deepsite",
+      "runninghub",
+      "higgsfield"
+    ],
     "highlights_zh": [
-      "Doc2Doodle（来自 Product Hunt）",
-      "Voyager（来自 Product Hunt）",
-      "Brandy（来自 Product Hunt）",
-      "Enio（来自 Product Hunt）",
-      "Website Conversion Audit（来自 Product Hunt）",
-      "Google Antigravity v2.39.0（来自 Product Hunt）",
-      "DeepSeek-V4.1-Flash-1214（来自 Hugging Face）",
-      "agent0ai/a0lite（来自 GitHub）"
+      "Agent Max by Animaker（来自 Product Hunt）",
+      "Krisp Voice Isolation API（来自 Product Hunt）",
+      "Stack Overflow for Agents（来自 Product Hunt）",
+      "Cloudflare Clef 2（来自 Product Hunt）",
+      "Claude Widgets（来自 Product Hunt）",
+      "Nekt（来自 Product Hunt）",
+      "Qwen4-35B-A3B（来自 Hugging Face）",
+      "Qwen4-35B-A3B-Uncensored-GGUF（来自 Hugging Face）"
     ],
     "highlights_en": [
-      "Doc2Doodle (via Product Hunt)",
-      "Voyager (via Product Hunt)",
-      "Brandy (via Product Hunt)",
-      "Enio (via Product Hunt)",
-      "Website Conversion Audit (via Product Hunt)",
-      "Google Antigravity v2.39.0 (via Product Hunt)",
-      "DeepSeek-V4.1-Flash-1214 (via Hugging Face)",
-      "agent0ai/a0lite (via GitHub)"
+      "Agent Max by Animaker (via Product Hunt)",
+      "Krisp Voice Isolation API (via Product Hunt)",
+      "Stack Overflow for Agents (via Product Hunt)",
+      "Cloudflare Clef 2 (via Product Hunt)",
+      "Claude Widgets (via Product Hunt)",
+      "Nekt (via Product Hunt)",
+      "Qwen4-35B-A3B (via Hugging Face)",
+      "Qwen4-35B-A3B-Uncensored-GGUF (via Hugging Face)"
     ],
-    "updated_at": "2026-12-15T00:08:13.779400+00:00"
+    "updated_at": "2026-12-16T00:10:21.822142+00:00"
   },
   {
     "id": "week-2026-w50-scan",

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sources": {
     "product_hunt": {
       "status": "live",
@@ -10,7 +10,7 @@
       "count": 6
     },
     "github": {
-      "status": "live",
+      "status": "live-fallback (primary error: HTTP Error 403: rate limit exceeded)",
       "count": 6
     },
     "x_twitter": {
@@ -33,14 +33,14 @@
   "counts": {
     "raw": 30,
     "deduped": 28,
-    "daily_written": 8,
+    "daily_written": 27,
     "suggestions": 15
   },
   "sample_titles": [
-    "Doc2Doodle (via Product Hunt)",
-    "Voyager (via Product Hunt)",
-    "Brandy (via Product Hunt)",
-    "Enio (via Product Hunt)",
-    "Website Conversion Audit (via Product Hunt)"
+    "Agent Max by Animaker (via Product Hunt)",
+    "Krisp Voice Isolation API (via Product Hunt)",
+    "Stack Overflow for Agents (via Product Hunt)",
+    "Cloudflare Clef 2 (via Product Hunt)",
+    "Claude Widgets (via Product Hunt)"
   ]
 }
